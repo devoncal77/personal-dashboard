@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-11-30T23:25:31.566Z",
+  "generatedAt": "2026-12-02T08:00:25.225Z",
   "mode": "Scheduled refresh",
   "markets": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": "$732.92",
-      "change": "+4.60 (+0.63%)",
+      "price": "$739.05",
+      "change": "+6.13 (+0.84%)",
       "url": "https://finance.yahoo.com/quote/SPY"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": "$507.43",
-      "change": "-0.17 (-0.03%)",
+      "price": "$509.16",
+      "change": "+1.73 (+0.34%)",
       "url": "https://finance.yahoo.com/quote/DIA"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": "$658.15",
-      "change": "+7.16 (+1.10%)",
+      "price": "$670.01",
+      "change": "+11.86 (+1.80%)",
       "url": "https://finance.yahoo.com/quote/QQQ"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": "$354.00",
-      "change": "-4.54 (-1.27%)",
+      "price": "$351.19",
+      "change": "-2.81 (-0.79%)",
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": "$487.20",
-      "change": "-5.65 (-1.15%)",
+      "price": "$475.46",
+      "change": "-11.74 (-2.41%)",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": "$413.73",
-      "change": "+13.73 (+3.43%)",
+      "price": "$424.46",
+      "change": "+10.73 (+2.59%)",
       "url": "https://finance.yahoo.com/quote/TSLA"
     }
   ],
@@ -53,34 +53,34 @@
       "sourceUrl": "https://www.npr.org/sections/news/",
       "items": [
         {
-          "title": "School buses, hazmats wouldn&apos;t have to stop at many rail crossings under DOT plan",
+          "title": "MLB locks out its players in salary cap fight that risks 2027 season",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-          "publishedAt": "2026-11-30T22:12:15.000Z"
+          "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+          "publishedAt": "2026-12-02T05:29:32.000Z"
         },
         {
-          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "title": "FAA head details causes behind November national ground stop",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "publishedAt": "2026-11-30T20:46:16.000Z"
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+          "publishedAt": "2026-12-02T00:05:37.000Z"
         },
         {
-          "title": "These identical twins are making history, with one replacing the other in Congress",
+          "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-          "publishedAt": "2026-11-30T20:45:23.000Z"
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+          "publishedAt": "2026-12-01T23:33:52.000Z"
         },
         {
-          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "title": "Legendary investor Warren Buffett dies",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-          "publishedAt": "2026-11-30T20:10:35.000Z"
+          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+          "publishedAt": "2026-12-01T23:20:45.000Z"
         },
         {
-          "title": "What does a Senate majority leader actually do anyway?",
+          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-          "publishedAt": "2026-11-30T17:00:38.000Z"
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+          "publishedAt": "2026-12-01T23:14:12.000Z"
         }
       ]
     },
@@ -91,16 +91,22 @@
       "sourceUrl": "https://news.google.com/search?q=U.S.%20Army%20military%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "News - Military police units among those training at Fort McCoy during November 2026 - DVIDS",
-          "source": "DVIDS",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0ZBMDBBLWp2ZFZfMWtLMVdzalBBUHcyY0E2cE5zOXFRZ0RpbDJQNWFjOU5lRFJ2UE5CTHVOa09UZE9rWWVDbnRqb2R3eUo1NkczVHBtQVVmcGNEZWZUTU4zRXhvdzFGMXR6OEh2RDVVUGVoZklqQzVTRWlmM3N4bXRKNW1LRWdYdzZsS1lpVnVzWEtoSTBwYlAzRWlIVTZZbHNIbVI0OXdyNGFOT2NPQw?oc=5",
-          "publishedAt": "2026-11-30T22:47:00.000Z"
+          "title": "Independent team probes lead contamination after US Army Iowa detonations - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVdjcmM0eXJRM2ZYYUFMSUp3dzQtbEVVSEpwLUdudnZsTWNBTlhaQWdNRlZlLVpYb3ZRVzlzMm1iNmFvQktUWEFKYWF2VjJ0SEFrbFY0a3hMY1A4ZUxyQnRwWHN2NEZFeHJZckp5RkZoUjMyR2VRQ29SbUgtQkI2NHVhRzg0dmNCd0UxVEtTVVVQU19XOTVEQTM1ZG9iQXlTbWFxSmFVb0Via1U2NjZMMmQzeXHSAboBQVVfeXFMUC1NV0xPXzNYRDFscEdjM0lPMWd6WmRXM24xVkYyOHFkamd1cVA1R19raHFrQ3BnaTFMSXZVUXV2N00xdmo1djFjZ3BDbWxCS09SYndOa2Mwd2oyMUNyOUxGZmxEMXFRcUxmRUg2NWtsbU5nQ295eHhxenVpZUY0TXctY2dFNkhua2JXN0ljQ0ZhYUk4UDVreHd1SnVxQkxHTzdPY0RZS0ZndV9mWGFqek82ekcwZWR3dlZR?oc=5",
+          "publishedAt": "2026-12-01T19:04:10.000Z"
         },
         {
-          "title": "Judge stops Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009 - ABC7 New York",
-          "source": "ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3pfRy0yQVpaZGcyWVJFR2luRlJrRHc4ZmNKOXJ0ZzViaF9CT2xKZkZ3UGJrYW9hMGplbEgzQWxpN3BObktDZFRjUVFSQ1BmLVpMQmpLdjY5bzlRRlpfY0wxVXRTWkhjZXE1VTJUTEh1N2xxd2RDei14LVNFdFZzeVdqMEFWQTBxdDNJSERWczg4MTM0dDZiSU5KdW5SYjFJYVY5NDg1UW95MXJKRld6cUlrM2dPZV9VY2h6SQ?oc=5",
-          "publishedAt": "2026-11-30T22:41:15.000Z"
+          "title": "Moore dismisses military record scrutiny as political: 'Believe the United States Army' - WBFF",
+          "source": "WBFF",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVVZdUptcHBmYkZueC1fUUlLN3d1UUN5TUxyc1FFMWxadTJzeExhV3hqUmt6Rms0U2xXLUZJR3FObzI5SVR0MnFjdE52cXZ3a0JJdG9Jd3VqX0JxRlhsWjllZlNITjlGZWNLWTBMTmlUOWR6VDZNazlibzJfanJxWjlrN1RTZkVzczdFZmRxSnNiM2xBYWQxdC1EWERhRlkyUGNicU1qOEtpTF83cll1dllDS2ZNenBiRGIzNw?oc=5",
+          "publishedAt": "2026-12-02T00:03:18.000Z"
+        },
+        {
+          "title": "Sen. Tammy Duckworth Urges Inspector General Probe of Army’s ‘Outrageous Failure’ in Iowa’s 5-Ton Lead Azide Blast - Military.com",
+          "source": "Military.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTVPRnJzc3lfUVIyandYa3NsaGhieW1zZWp6VVAzUWhhcE9GUUtVcjh4SndlLXZDZjB1SWszcTMxTVdoQlk3T1hGYjBKeE91bms2bk0tbTh4X0tJY1I4RHJCZzVjMjh1U05LU1pmbXFBS2ZBMC13OThkaEotMDZYYU5SdnJKZnJKYVBtLVltNFhHTlYycWI1VVo4NUg?oc=5",
+          "publishedAt": "2026-12-01T16:09:37.000Z"
         },
         {
           "title": "US Army unearths historic relics, graves during construction in Hungary - Military Times",
@@ -109,16 +115,10 @@
           "publishedAt": "2026-11-30T19:23:53.000Z"
         },
         {
-          "title": "Federal judge puts firing squad execution on hold for Fort Hood mass shooter - NBC News",
-          "source": "NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEI4Z2JLLVEyQUhuaWZGM0Ixdm11SFdLXy0xeXVtR0R5VEM3c3FkcjEwQzFLWFlOU1Jab0hfR3ByeGVnNXdJMGNKUWx3eXNOTm0zX1JCN1ZDdlo4OHdiTmNRSmtNbnMwOGM2dXNLRDBDcHV1RE8tbkUxSXRUU1ZoSVUxT3pKeTBfaC1ER1JiOGwyanpZWDFrZmFOMTZaMXh1LTJTYlh5aXkybkN1NXZ3OV8yMFp0UkRqYkE?oc=5",
-          "publishedAt": "2026-11-30T22:54:52.000Z"
-        },
-        {
-          "title": "US judge delays execution of Fort Hood shooter Nidal Hasan - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
-          "publishedAt": "2026-11-30T23:02:03.000Z"
+          "title": "News - Military police units among those training at Fort McCoy during November 2026 - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0ZBMDBBLWp2ZFZfMWtLMVdzalBBUHcyY0E2cE5zOXFRZ0RpbDJQNWFjOU5lRFJ2UE5CTHVOa09UZE9rWWVDbnRqb2R3eUo1NkczVHBtQVVmcGNEZWZUTU4zRXhvdzFGMXR6OEh2RDVVUGVoZklqQzVTRWlmM3N4bXRKNW1LRWdYdzZsS1lpVnVzWEtoSTBwYlAzRWlIVTZZbHNIbVI0OXdyNGFOT2NPQw?oc=5",
+          "publishedAt": "2026-11-30T22:47:00.000Z"
         }
       ]
     },
@@ -129,10 +129,16 @@
       "sourceUrl": "https://news.google.com/search?q=United%20States%20Military%20Academy%20West%20Point&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "A West Point cadet drugged his girlfriend to force an unwanted abortion. Then he went to grad school - AP News",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcW1YekRsTGJuY3pvNUlQQ3pUeE1QdWZELTZVTWRDdTdyVVFNbXluOG9uQVhaaVBZRzlYMXJyMXlzdjVlanZFNXZIMnBoQXFWTnJSNG1Jd2M2eGI4dGRXNjV6ZExIREFUQjJXT0hyWlV4a3VRandKNEVDTXhhVU1hTXpNV0gwODBodmU4cDVuTU5aSHN2Y1lmbFdoNEdBeHhlaVgyRWhfWU4wVEk?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z"
+        },
+        {
           "title": "Countdown to MetLife: 2026 Army-Navy Spirit Week Highlights - United States Military Academy West Point",
           "source": "United States Military Academy West Point",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1o2QUlqM0J0Zko2bkg0V2kzcG44U1RVdlNjdkFOeGRKWTJlZVdNaWZsVmkyYlNJZ2piWHdveklrN1JaTmNFSWt2SjJVdjRLa3AwVzhTTkpmcFllVzhWdlFETVRDRi1yaTFWelFGLWdQOV9mWHNCZTdGbEFJTzRNUDZhcFdKb0l5T3AzUDJ2eE1tOXBIZHZxSU9uc2F2MDJZcVVKcVd2UQ?oc=5",
-          "publishedAt": "2026-11-30T20:48:45.000Z"
+          "publishedAt": "2026-11-30T20:53:36.000Z"
         },
         {
           "title": "West Point Class of 2027 Cadets Named Rhodes Scholars – Nov. 15, 2026 - United States Military Academy West Point",
@@ -141,22 +147,16 @@
           "publishedAt": "2026-11-15T08:00:00.000Z"
         },
         {
-          "title": "The Law on Brain Technologies in Warfare Series - Still Human? BCI Technologies and Human Rights Law - Lieber Institute West Point",
-          "source": "Lieber Institute West Point",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjcwZUN3ZVJmOGZoYXJPcWVQZjRnSVRkWFJWR283Y3FKZzF6MUhwejRDT0MySzRHejFmaGE3dlpaVlhURVdHQmdCSXVKc1d5MDJ1TFV1dC1lU1ZnV1lqRV90LThZU1ZRMTI2TUFGQXpKQVNFbHlCYnprMU1xU3BsSA?oc=5",
-          "publishedAt": "2026-11-30T19:35:02.000Z"
-        },
-        {
           "title": "West Point Professor Takes Command in Army Reserves - United States Military Academy West Point",
           "source": "United States Military Academy West Point",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2dsdlVXQnlJc2Q0R0FiWjBrNWwxUkhjR20yVFBTLVBJaVJxSE93TldRcmdtZkV3TDluczVWc25lTkl1NmdabENWZ0JJWnJpWEhqYzB3czRUUlo3NHgzV3dNMklrMGZnZ2Vta1hVdlVBenRRZ1BlLU9KU2FOYWQ0TGxXcy1maXpJc1A2bUFReFJpSE9SODlhcEZB?oc=5",
           "publishedAt": "2026-11-12T08:00:00.000Z"
         },
         {
-          "title": "The ICJ Gambia v. Myanmar Judgment on IHL and Genocide - Lieber Institute West Point",
-          "source": "Lieber Institute West Point",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83anhiUDE0T1ZMRDRjUTFXeFFlRUFfQzUxWFJ1OHVvbE5BaG1HRll6WFB2a2pDWmt6ZnYyaEhQZTE5YTNNTm5qeTFFa3JpeFBIQUZlMmMtYmU2LXdobjRPSTVTaHY1VTl5V2I3QldEV3JSaHo1bWpsQl9JNTg?oc=5",
-          "publishedAt": "2026-11-30T17:49:18.000Z"
+          "title": "West Point Welcomes 62nd Superintendent – August 17, 2026 - United States Military Academy West Point",
+          "source": "United States Military Academy West Point",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEZWeVhtYXUwYm9aUUt5ZHB6WU82VGlxR0J6aTFLTlRSa2V5bFB4NXI4Tk96YzFvQnZFZmJ4Q1FoVFNfYllJVEF3WENtbFFqcU44M2pwb3FYWC1VdXFTa3lwNlNzUFZTUi1QVkhUeFBoNzV4MWNCN0ZGN3VlRGNaX3NKcFl0Z3BBS1lmOUJ5Z0JBd2ZPaks0NTlKZkZ5dDNrZkE?oc=5",
+          "publishedAt": "2026-08-17T07:00:00.000Z"
         }
       ]
     },
@@ -167,34 +167,34 @@
       "sourceUrl": "https://news.google.com/search?q=Army%20West%20Point%20Black%20Knights%20sports&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Monday Morning QB – Rice - On3",
+          "source": "On3",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUFN4UGtrcGduQXl6Q1QxNG5Dc0JsMGI4Q1ViTUw1QzhiZGd1NmZoQl9fQ0lDRjkxNTVNRFUwdnZoODVSNEY0UDhkUnkybG1nNTUzakMwRWdTTGpYSUJBYlVlWmN6STQtQVM5UjRzcHd2T3BFTGFLUEZhTQ?oc=5",
+          "publishedAt": "2026-12-02T04:15:05.000Z"
+        },
+        {
+          "title": "Army Football Lands Six All-Conference Picks, Five First-Team - BVM Sports",
+          "source": "BVM Sports",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVVROV9NeVZpa3M3ZjRNSkZQU05DS09OcmFLTlN4NGlvUE8yZjBPb0RENkZvZVVhckx1UVI5dG9kWnl1Qng0YlRrVGZlWEtwa3Q0YTl4ZXp4V19hb2tVWm4yX2U5WldXUEVCREJyMVZJbXpJOE5IT1hzYUpBRjJtMVdMdS1XX0lZWFNjTjhRLVAxcVZvZ2NwbTZn?oc=5",
+          "publishedAt": "2026-12-01T17:29:14.000Z"
+        },
+        {
+          "title": "Army Vs Air Force Football 2026 [Image 9 of 9] - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44eDVhLVJlZDZoTS1fYnpIczFTaUViMlpqcTRuLWRibzZyN0pyem8xRzF2czVHb0trWW5HNFZXZmUzdVRyMmdsLW5PLU41bXZnNlB1LVNiRW5MNG9sRTRabFNlRjZ3VURDb0JJRWY0NFh3dTc5M3BhUzY3Zw?oc=5",
+          "publishedAt": "2026-12-01T13:31:00.000Z"
+        },
+        {
           "title": "Honored Division Week #11: Black Knights play final road game at Rice before Army-Navy Game, honor 1st Cavalry Division with gameday patch - United States Military Academy West Point",
           "source": "United States Military Academy West Point",
           "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQVNkV1VwcVBCaVlUZG5EVWFxNElQd29KaWRJMGVMQTB3UlpZZXNEZjZvUFBTYWlnWm1uYW92QzMzMFllQnhGUzJoeUhvSmRudEl0T0NSLUJZcmotT2NyOTlVRTNWaGZJSTJqZ2JtZmliNmFXd0lUdlRKdFZERnpuYVdDbEZpSEhwUHpBcmk0aTNPakVVT21EQTNWeVVwQTVfdDVqeExMUVJfMWIwU3N1Wm1LdkRVcWRNZE5obVdxelFzNFRuWlpFVGFuTXR0RTlMSzRydnFSMFNBREFpNVBSdGFtaGJPaTRNRnZWeFloclpteHhyWURCRThlQlpPemNLQUh0UlBhOWxPVVdhRWZFTnZB?oc=5",
           "publishedAt": "2026-11-25T04:07:01.000Z"
         },
         {
-          "title": "Army Basketball Hosts Rider at West Point Saturday Night - BVM Sports",
-          "source": "BVM Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMmczTVBkODdNd1htdEV0ZWNjaGNwQ0JOeGU4cGk5a1JCRFBlS1hxaEp1b2ZCZFpKeFZLanBwbmJoN1o3RWhhQ1Jnc3BXbk5fWlRhTE92c0FxNmhiR3RlZ1NzM3BaX3ZGaTB5TE1LWl9ld2pld0RDd2pZamd6X1ZOY3ZoS0g3TUxoX2FpdWs4TW9jMExF?oc=5",
-          "publishedAt": "2026-11-28T17:13:51.000Z"
-        },
-        {
-          "title": "Honored Division Week #10: Black Knights enter final home game facing East Carolina, honor 1st Armored Division with gameday patch - United States Military Academy West Point",
-          "source": "United States Military Academy West Point",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdjNrRjdGQ2d3SlZGWGlNOFJybEw4M3VSVXJKRGhGY1B4Q0JIT1dPZFZPSGRuZ2dYaFo2YkwtMG9NMmFDaEhxMXprZG1PcjVWeG40QjBUOTgzV0V2VlUyeUVYRnpIWFJYZ1hBS0pPaXlsU29HSko1aksxeHdBdEYxazFsQ2F3VG8tNlRVMFFENlZRVGt4cDBJai0yRXF1c21hWlpCUFp0ZVpreXJMekMtLXVmZUd0TGkxbHktRVZUSFgxTnY2YUJtcVFoeVFFU01OTXFoYjc5ZUZ4ZnVUY3RVWHA4a2NvYmV1M2d3ejh4c0FZbGo1d0Z4anF2MFRMQUlONnFwd3k1Z3dGTlgtcER5Tw?oc=5",
-          "publishedAt": "2026-11-19T08:00:00.000Z"
-        },
-        {
-          "title": "Honored Division Week #4: Black Knights face Louisiana Tech, honor 101st Airborne Division with gameday patch - United States Military Academy West Point",
-          "source": "United States Military Academy West Point",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY0MyM0tHOEpzQ2ZDdDc3VF9QQ3Jya2lyYjFHc1V4VmpBQ3YzOFQycFp2UmNkeWFvSTBEcWpobVdjR0gweDNGNDZUODRXNjJzd05HUHNfNXlzbm5TZHN2azNaVnMtMDhCNjM4MFZ4S3g0YTVTeVRGWlhFaVlFdVlwYkF1MVlWOS1wSUQzbmxydjZpdEhDY3FfU0s4VW9OY3U1TVdidzEya3ktNTg1aTJHVzdZdzNfYk5WSlpDT1BPeVdYdlNoVFR3cmZOaTBNd0dldzhnUVc0dVZmd1dIVEs2NEdMUzJqMXR6WjZOLUl0SW9oS3FC?oc=5",
-          "publishedAt": "2026-10-02T07:00:00.000Z"
-        },
-        {
-          "title": "Honored Division Week #2: Black Knights honor the 25th Infantry Division with gameday patch against South Florida - United States Military Academy West Point",
-          "source": "United States Military Academy West Point",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNejM0cVFLRllGRmNlTWZxcGVFMVZPd1NCYjQxMW5xSzhzQ3VBbS10b0R4TFpTNWxXWE9YZUsya2pIMWRqc21BSGcwQmI4bGo5Qm5KQ2JaZGlhYmFlUUlzNmRkX1ZzU2VPeXloNU5ucWxIbGVma29YQ0VhejFBaU1mdFZyMXNRaFJ2VElzVWxWVUhqTVVoRDJkMkgzNVJkLTY4cW5IRDhHZWxsVlY4UTlnVEFZQXZlVWpWNG5FTHhUdFItSmROSHBoWG5sN0pZaW52LUJsVnZQX1FreHo5LTdOMUQyQzJlbjNKbmVHY3dheURKdGtIUnBXR1BoOA?oc=5",
-          "publishedAt": "2026-09-11T07:00:00.000Z"
+          "title": "Army safety Caleb Williams earns awards for his two-pick performance - Times Herald-Record",
+          "source": "Times Herald-Record",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT2h1MWdKb1IzcG9JSlRmVXhVbi12cWJEZE94VGI0aUVwekdMNHg3MGhLem92SnZqajBlN1YyRHhDZ0hIZmp4TU1YR0dhSm1tVldHakdnZ0VGakNmUGN6TW5IZFVuX2ZlSVJBOE1vRHFlbXhVMV9qTHFhcmQtUHVoZXlCLTN3VzZaMlIyNzFwNWdXWGRFYUR3WkFGRUJyZ0VsWHZualA2aDBBcVFrSHFPcGl2dFliSDZnMnc0NFMwXzJabU10aDVvcjIzWmVMdnZQcDhwM2t4SzVteTBP?oc=5",
+          "publishedAt": "2026-12-02T03:27:00.000Z"
         }
       ]
     },
@@ -205,34 +205,34 @@
       "sourceUrl": "https://news.google.com/search?q=Pittsburgh%20Steelers&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Steelers, Aaron Rodgers Drama May Not Be Over - Sports Illustrated",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObzc5UGoyNEwtOE5BVDVaTklQb3kxeGR6aVgwSWhYUXQ3Uzc5ZU9haWRsMUlCYU1OV0YyZWZxRG9KME40NVJJQXNVRTVodlNKZXR0YkVTaHgwQ2h4SEZLeUVqM3RIZ2xYdTUzSlJWOVRPaXJLM1dCX1FlMVVXbUI2Yzk2Ny12RXdVZXlsb0pxQUdhWWs?oc=5",
-          "publishedAt": "2026-11-30T16:00:00.000Z"
-        },
-        {
-          "title": "Deshaun Watson injury comes at the worst possible time for Steelers - Still Curtain",
-          "source": "Still Curtain",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemg1dWJMaUJaaUNiZHZ5NUNLcXBoNTdpQnZoc01QWERsUmZrbE9TTEc1NkhTY1N3aWp0ZFRxbWVIRWJyZDB3bWFxZzktSG1nckxjWVNBZHoySGZiUlladENjWXo4WG1IYm41NGMybDJKWkppM0c0R1VYMVFEWXFhWWZ2cGRab2xqMFY1Vk95eDBvalRFOXZF?oc=5",
-          "publishedAt": "2026-11-30T15:01:33.000Z"
-        },
-        {
-          "title": "Former Steelers Wide Receiver Lands With NFC Contender - Yahoo Sports",
+          "title": "Steelers Get Ugly NFL-Worst News Despite Dominant Broncos Win - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRi1NaXRnS093aUt5aE9wcVRTMGJLeEpSSzREYUlXd3I5ZVp4dWlVQ0ZRQm9BcUwtS1ZTb0xMX281OUs2Q1Y2eTBObjE1T2FlblNnQ0I3X0FpQjJEMVM2TGstOW44VWdubWJUR3JEdHRoUGJhYm1HdUZZLWFoWHNkR2FrMzB2VlNrZzVjUEdpRzl6dw?oc=5",
-          "publishedAt": "2026-11-30T22:14:10.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDFDTXQ2Q3RVSmw5TkdlaERfQU5zRVFlZTBwaFRGNFJZVFRhNkJGdjBxb0NDYkJwOHE2NHB6T0ZJQW40UFFaY0RJRDJEZjBaVGxIUmN3TEl6c282ZzdaTTA0MGZXemdwUGk1LXlUSG40NzJBbXlwNHd2MzdsQU0tSHBZcHFuZ3g4?oc=5",
+          "publishedAt": "2026-12-02T06:34:00.000Z"
         },
         {
-          "title": "Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers - ESPN",
+          "title": "Steelers make roster moves - Steelers.com",
+          "source": "Steelers.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jcFJubjNqTmJTLW9EeFUtZmp4c1hsNHd3OVNOYmg3ZUVPc0Vvbld0czJOc2FMU0NZTTF5S1VVdEhnMVhDcFJIalBVelB5clFwR2JrdFU0eFZQSnpWR1FYUjZiTDVkZ2RpQ0NBaDdFUQ?oc=5",
+          "publishedAt": "2026-12-01T17:39:54.000Z"
+        },
+        {
+          "title": "Steelers DT Derrick Harmon headed back to IR with nagging foot injury - ESPN",
           "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGJJa2NmZGw3X3Y4VzlMR0hFMmF4VnlyN0FUMU90VkZzQVFZN1ZhVUhLSi01Tm40eGhvNUVvSEdZQzVhLTlEbjk4b3ROZjlmVm1nY2tDVERDdDZraGx3VGNPWmtXQlVMSjFkOV95Z0VIV3ROUUlMUDdlSnJDcDN1YzRNNHI5aldQaXdpbjY5dGoxeEI3ajl3?oc=5",
-          "publishedAt": "2026-11-29T12:30:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2NiRm1oRENVZlpyS3BUeDJsQlJrcml5emxmWmZXeVQ2b3NXM2tLR3ZCcGlQSnNPd3pfbUw1ZEtFM1B4WmRIWFhZQkhabHBKUVdOckJXLWNXZzdvd2theUI5R3BRaWNFbTdENVpxbFZ1Q0ZnQ20wWGZXcG4xRzR0b3NiQ1hpWk1pTHpjbllFRQ?oc=5",
+          "publishedAt": "2026-12-01T16:51:00.000Z"
         },
         {
-          "title": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show - Bleacher Report",
-          "source": "Bleacher Report",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUswUDV2WDFHWklhRHZUaGdOT2VzVTNsZk5yNVRlcG43ek5LdUlfMG0yTDBCVVpFTm1fQ0tXRnhpVDVuR1d6T2JEQjJzdUZ0TExpUm5JckRQQ19ROGY3Y09HVDdpMklDSC1RZFhsNFJERC1wWW9jYTVoaHU4N0pyU3g5OVFkb2J5b3lzR3AtN0JXekdkWXIyVzZPVXgtUk5rRFdXVFE4S2ZibVBJQkVpZ2FsR2hGcG9CdWNDTnZfTmN0dmZ0RndBYS1HYWJSOWM?oc=5",
-          "publishedAt": "2026-11-29T17:51:10.000Z"
+          "title": "Pittsburgh Steelers lose promising defensive tackle to another injury - PennLive.com",
+          "source": "PennLive.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0VtbURjR0ZUY3ZQYWQzeFo1X0tpeXpPc25pQW1icG93djNfVlFodnd3aVRlckFBOVJmWGc2aVcwOVhBWXNHWHVEb1ZFRWtLeVI4REFOc3piQ0FMNEZNVXY5UkdLRGdhdUhZNk5iX1R3RXJfRHVpY1UyOGRLQUZwTUhaT19qbXJYUjJVbWxYRVEzVUhrZW9TNWlhWTl6YlROWEFQREdMbG9vQllkRExKTFMzTEh0NDA?oc=5",
+          "publishedAt": "2026-12-01T21:00:00.000Z"
+        },
+        {
+          "title": "Steelers to wear Throwback Uniforms vs. Texans - Steelers.com",
+          "source": "Steelers.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDA1YWNZYlRQQ0FWaVRoT1BYLVZINGJrajVOaHJHN0M0eVpZYlFlVWVJMmFhWUlXSTN6SDBHZGdINjVkUUhzSFAyRUlhcHpzaGVvSGFkNmRhTlFzVGhfUkVRSmJFZnV2RFA2NXMzZDlpLVphZGhBYVZOTWloTkJ5eg?oc=5",
+          "publishedAt": "2026-12-02T00:04:52.000Z"
         }
       ]
     },
@@ -243,34 +243,34 @@
       "sourceUrl": "https://news.google.com/search?q=country%20music%20news%20new%20releases&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "James Johnston Releases New Single ‘Heaven to Me’ Following Grand Ole Opry Debut - Rolling Stone Australia",
-          "source": "Rolling Stone Australia",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3VxUXRKTHdQNWRkSU1wYjhUbERZbEVydzdvRjVCVVBqLUF2UnBJUlhSX0p5clBQWDBIb2ZHeVVSTGRZYkcyblljQnUxNkpDRHVGYkdYOEhXVlVxRXZYRlI4NUloeEU4S3NxODVvQnAtSlFPandiVm9WTzJIZzNBTWg4dUZUNk16OTE0MmlJWTBjMUlNYVE?oc=5",
-          "publishedAt": "2026-11-27T00:10:03.000Z"
+          "title": "Ella Langley Is Top New Artist of 2026 - Billboard",
+          "source": "Billboard",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZFQ0ejNtNnhuaXpMbnR0TEMwZnRqbU1oQVJqVUtUS0hTcDY5ZHpuY3BjY3dGV09YNTJGRWI4eVp0bXNOSktWRkdySXIzSkhKVU9lMlZhMlZ6TjVvUUI3WnZRUzVvUVc1YndUam4xRWRUdHVEQklsRnNjaGpPZTRjMktIY3BMUENQV2Fsa3hPTXc?oc=5",
+          "publishedAt": "2026-11-30T16:05:33.000Z"
         },
         {
-          "title": "Dolly and Ella keep the country airwaves humming - Madison's Country Q106",
-          "source": "Madison's Country Q106",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWVNU1Zjay1wUTdwSG9wc3kyVkdxMTRURTRVVTc2MVJZVHBlWjl1NTVzYWg0WUFBeTlVVjBfZmx4UU1rU1ZqQ1B1R29RNFBFb3ZxQXY2aFpKRTVmckgxZ25RUE15RXdQNUFRblNONWVjdXZSRGFYbWJHUmZ6QWtaVFJWeElzRnZh?oc=5",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
+          "title": "MusicRow Reveals Next Big Thing Artists Class Of 2027 - MusicRow.com",
+          "source": "MusicRow.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcE1QMTQ0VVhqbnJmdU5LVmptaU0ybXFrMjgtUk1zWWVfRHdvSWZ0R0hQb0xnUXdYbGw1N2x5VmY1bzd3MHdmUS1ZUDlFa1RKbUJ6TDc0cVczSVRYcjM5TFJjakM0MEJ2MjBuczVzZ01ueGV6YW5McUVmdFY0blIwRncxeXM4N2RUbFFZ?oc=5",
+          "publishedAt": "2026-12-01T19:14:32.000Z"
         },
         {
-          "title": "Wyatt Lowe Celebrates Deserts Album Release With Headlining Show In Los Angeles - All Country News",
-          "source": "All Country News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzdqRGEtRmZZcFBqenpLTWhvOURLT2szU3JYTkNHQm5RMGQ5QTV4dlZkWXl3bUdVYWhRT21KOUpISlBCQTBsWW5tVkQ5TGdmYUlKZFRKLXRRdDg5TXVSQ05VWG9XdmFlNHpFQzVZVjVIalMwWjRpWlMxaU11WUxCTFpSOGlIMGVqTkFUQjdZZG9iRHZHRExqWllqaUJneFQzZTIwdVdqTkNoZDJfWEZheVF2NDR5dw?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z"
-        },
-        {
-          "title": "Reba McEntire releases ‘Could Have Been Raining’ EP - Big Country News |",
-          "source": "Big Country News |",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd3VFNkFxTWVobS1CSUJVYVN5c3Z6VHFwNjJ6V21WazFwOGoxTXdWZ1AwZ1NLVm5qVTdOYkZ5Nl9RVlRtZFdoRm5mMERQNEZ2TGVhMEl0OEJ0V2dZZkhELVppSG1tVzFDbDNxU1JoQjc5elkwdW04aFFISkNWN05vWk1iTmxaVHpyOWtMMGVWZHd3SE9qOVE?oc=5",
-          "publishedAt": "2026-11-06T11:21:23.000Z"
-        },
-        {
-          "title": "August 21st, 2026 is a Busy Day for New Albums. Here’s Your Guide - - Saving Country Music",
+          "title": "2026 Saving Country Music Album of the Year Nominees - - Saving Country Music",
           "source": "- Saving Country Music",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmtUNURvYmpOZk5uSTA3SlNPc3VTR0kwOTh0OGEwcDBUOUxXVGVqSnEwN2RFbVBvMWhhVmRoeWJqV1hxNEczUVRRRXJyYk1qenB6cEc2cWZXU3JIamlXZjA0LTE3ZmM5YWtkbUZBQWMzRFNaRFNodzFXRnJYZE5GLWg3eVZJQ1hxeWFyemJzV3NHM2xxWlV6aVdB?oc=5",
-          "publishedAt": "2026-08-20T07:00:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2dXeGwyRUhKSUtlMzZJdHdJZjNEc2dqU1dRUTE2WnJxUG9tc3BFR2lzU3FhN3JaRkpMeTJZQWNpSWZsZlVOYzFyandaNlpwbW5BYXZTUWNDZVRnWXgwSWdNS0d3N2hpQS02QXJ0aTkzLWxUNkpEQW81ellzWUd0c1ZlTE9mTkpyNlY0WA?oc=5",
+          "publishedAt": "2026-12-01T19:37:31.000Z"
+        },
+        {
+          "title": "Riley Green scores eighth Country radio No. 1 with Toby Keith inspired ‘Think As You Drunk’ - Entertainment Focus",
+          "source": "Entertainment Focus",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdlkyQUZOZFJyTzctYlNtUGtWMnRRNXpXVC0yeE9TbDFpN3hJVExuazhfVXFEMGFuRlNvcHdBUEdyX3BNNUtaSzVlcG96YVRCTVgwdXJ4N2xSdTZZY0x2ZEdRZFZ2ZXllTlFoeEZvOHhnUjdCa3plcTcxcXpRRzBrcU9aaHpOTzBOVmFZb0tleHNqa0hKSjNQMGxMb0N4LUx4VWFRV19Na3lkYWdldURVNEFPaS1CMC1jSXpQMFF5a3lDT0dYYmc1b2JYb2s?oc=5",
+          "publishedAt": "2026-11-30T17:27:55.000Z"
+        },
+        {
+          "title": "Ella Langley Makes Billboard History, but It’s a Fellow Country Superstar Who Claims the Biggest Album of 2026 - American Songwriter",
+          "source": "American Songwriter",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQV80cnV4SklFWGhHTkYwOEdsMXVIQzhNa1RRYW5uMkxwaDJZamQ1V1hFM3hwd095ZXp4U2J2UVF3TXhpOERpdmE4anNoTkxTdll0ZHlsY1V4YUJqZTNrQ0hTZFBWVklYME1sNTNXb0haQzBDNllpZm10SUhpYzBjODRJeDlpNWVNcDRNdVotaXY3V19Eem1aU0JsZ2Zkd21JS2xrT2FXRTdNb0s5LXNnbUQ5UkFIMmF0OFpHSnE4YnVzY25yaEFUUHZZYk9nZzA2RFVkVTlZMA?oc=5",
+          "publishedAt": "2026-11-30T18:25:26.000Z"
         }
       ]
     }
