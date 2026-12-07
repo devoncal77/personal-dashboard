@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-06T18:44:12.451Z",
+  "generatedAt": "2026-12-07T23:50:14.698Z",
   "mode": "Scheduled refresh",
   "markets": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": "$728.08",
-      "change": "-11.10 (-1.50%)",
+      "price": "$721.14",
+      "change": "-6.94 (-0.95%)",
       "url": "https://finance.yahoo.com/quote/SPY"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": "$507.56",
-      "change": "-4.17 (-0.81%)",
+      "price": "$504.42",
+      "change": "-3.14 (-0.62%)",
       "url": "https://finance.yahoo.com/quote/DIA"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": "$654.41",
-      "change": "-17.75 (-2.64%)",
+      "price": "$644.16",
+      "change": "-10.25 (-1.57%)",
       "url": "https://finance.yahoo.com/quote/QQQ"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": "$345.87",
-      "change": "-0.98 (-0.28%)",
+      "price": "$349.46",
+      "change": "+3.59 (+1.04%)",
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": "$450.00",
-      "change": "-17.11 (-3.66%)",
+      "price": "$458.57",
+      "change": "+8.57 (+1.90%)",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": "$410.65",
-      "change": "-14.11 (-3.32%)",
+      "price": "$368.12",
+      "change": "-42.53 (-10.36%)",
       "url": "https://finance.yahoo.com/quote/TSLA"
     }
   ],
@@ -53,34 +53,34 @@
       "sourceUrl": "https://www.npr.org/sections/news/",
       "items": [
         {
-          "title": "A skyscraper in Saudi Arabia&apos;s capital is hit in attack claimed by Iran-backed Houthis",
+          "title": "Federal court blocks Trump administration&apos;s posting of unredacted &apos;USAID files&apos;",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "publishedAt": "2026-12-06T17:13:38.000Z"
+          "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "publishedAt": "2026-12-07T22:59:54.000Z"
         },
         {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "title": "First images from NASA&apos;s Roman Space Telescope capture the universe like never before",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "publishedAt": "2026-12-06T14:55:35.000Z"
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "publishedAt": "2026-12-07T21:57:52.000Z"
         },
         {
-          "title": "California could be the first state to require standards for powerful AI models",
+          "title": "How 23/5 stock trading could change the markets",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "publishedAt": "2026-12-06T12:38:44.000Z"
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+          "publishedAt": "2026-12-07T21:13:50.000Z"
         },
         {
-          "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+          "title": "Tesla and SpaceX call off a merger — at least for now",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-          "publishedAt": "2026-12-06T12:25:35.000Z"
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "publishedAt": "2026-12-07T15:38:23.000Z"
         },
         {
-          "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+          "title": "As Germany&apos;s far-right AfD prepares to govern its first state, resistance is growing",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-          "publishedAt": "2026-12-06T12:00:00.000Z"
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "publishedAt": "2026-12-07T15:38:13.000Z"
         }
       ]
     },
@@ -91,28 +91,28 @@
       "sourceUrl": "https://news.google.com/search?q=U.S.%20Army%20military%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Army lays groundwork for death row executions if Trump gives approval - ABC News - Breaking News, Latest News and Videos",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzRjb0xPbC1DMk1ERUthMlZSQjhrRG00bzFKOGs2YlFFU0xsa1ZhZElNa1pLWC00VWVtNDNDVGtOSHR6cUNERnpCVU1oUGZDYV9vUlc2SjJuRmo1elctMG14bEhESlQyV3E5cnpaa1BCRFN1NnhZYjFBdXlVdFdmRXNnbWdCRmRnOGRqdVgxZHpyY0V3b3Ric3hzcTl5bWfSAaQBQVVfeXFMUERMemxQT09LZ3BCVVRwbmZoT0ZTSVpWMzRmNk1KeUlRVVNweEtMRUtDRElxTERLeXF6Mm9yOTFVNk5aTDUxSC04YXQwWWhkRW53VzRZT3dybDZRV0FDSFBVU0xUV0VOQUFUZTBLb3VJM3RDNU1sRHhmV294ZG41VmtFcHMyVWtKOUJoUmcxTjVnR1N1WnMzNHg0bUVIbk45eXltVV8?oc=5",
+          "publishedAt": "2026-12-07T11:16:16.000Z"
+        },
+        {
           "title": "For Fort Hood shooter's execution, soldiers were instructed to film multiple angles, sources say - CBS News",
           "source": "CBS News",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbG9VUnVsVUlfUmFQWERUdEtYMnNzenduQ3hOUFVYdm5KYlBZQlVVa2lKalpROG40YmFCUDB3U0tNN0xnWVdxeDh6NXBfUEtMMHQ5Vy0wVDFEYXB4T2E2MEVINk5ZdGh5cTR6YkFVX0ZiQzVnT3czNkNadGN3SXdBYXlPNEd6MDJaZVFGZDBuRnM?oc=5",
           "publishedAt": "2026-12-05T20:20:00.000Z"
         },
         {
-          "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-          "publishedAt": "2026-12-06T13:37:50.000Z"
+          "title": "News - US Army Europe and Africa outlines efforts to operationalize deterrence at LANDEURO 2026 - US Army Europe and Africa Command (.mil)",
+          "source": "US Army Europe and Africa Command (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSnNGV0NpOE9IdUp0aFhWalYzM1BGUGtDUWw5R09Xd1lGMEZ3RnFGaDM5emhBb3BlSUo2VjlheTQwVVM4QjlHd2Z4REZseU5BUndPbzNsaV8wRFlLVWRmNzd4Ni00N1ZGeUNwMDRpazBDZE9LZElBdDBXczZRSlEweElOYWY2M2hrRW10dy1Tb2ZGYjFLVG5hTml5NTVYbVdpZjExMFhpQk5oYkdydVdTb3p1OWxPU1pldjNPRDA0b2dkaEo5ZkltczhIQmpDMmZaZHJCcXRjRjZoMWROb3lxX0RxeHpOVTBGOUE?oc=5",
+          "publishedAt": "2026-12-07T13:12:38.000Z"
         },
         {
-          "title": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2026. It was the first time since World War II that an execution in the US had been carried out by a firing squad. President Donald Trump approved the execution in October. He canceled plans to livestream it following an outcry. #dwnews - Facebook",
-          "source": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREo5MXl5ZEdEMkVpQ2FyX3o1aUdldzhldDgxZWh6RnBoSElWY2hRMm14MnctSDdKOEVfTmFMSG14M1pzQ0NoenFFTjVDZXpLZlJLV1BwSURLTVNRcEFxNzdKalhVRW5HcUJ3empjazNMMDA3WlZaQndtYVNjRERtN01tYk83c2MwUFRyMEswaEExR3pWRjBlbl9SWEZSZ3F1eDE1YVZFbXEtN3R2VnFzUDM2cW9hMDc3QXYteTZ4QXdoemtsSlBzN1lvNzQ2b01YZnlUb1RhN0NaT1B0RUk1Zmt3?oc=5",
-          "publishedAt": "2026-12-06T16:30:14.000Z"
-        },
-        {
-          "title": "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case - CNN",
-          "source": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWnZ5SHdWdmMyVzFqQnZQN1hyMDFCSkNRRXBhandkRWJxR2NlbFJ2MnRIa3o5Sm1zVUZyTTFneDdYYmdBRXBVVi1xYlJWSG1oRU9wZkhwOXlQY3o0RGtIazc1Rl9VWDZpNGpHYkREMjMxUkZJZFoxNDhkdw?oc=5",
-          "publishedAt": "2026-12-06T11:30:15.000Z"
+          "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained - Defense News",
+          "source": "Defense News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb2JWbmlTaG1JZ3N0T1NoRWNBX1Uwc2NKbThQRGZjbEcycDhXdk51X1RPb0VDb2phNjFiaVNpVmNSWUJNa3ZEWk5kTkN2b1lldXh5OFlEcTZtSjNYZ3Vxdmg3N0pXTkg2azBwd0dJb3J6UmtOSG1uUjg2ZG1mSlR5TTZMNnRDTFdJZkNXMkNpd0JhUlRXQVh1eUxRSE4wVVBqdHR4WXgwYkZVZHU4T0t1dnpxR3FKTERCenNYRDUwYXJwRzQ?oc=5",
+          "publishedAt": "2026-12-07T12:35:52.000Z"
         },
         {
           "title": "US Army firing squad executes convicted military base shooter - AFP.com",
@@ -129,16 +129,16 @@
       "sourceUrl": "https://news.google.com/search?q=United%20States%20Military%20Academy%20West%20Point&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "U.S. Military Academy at West Point Band Concert - C-SPAN",
-          "source": "C-SPAN",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGF0VzRNRTFTVDY1eXg2SGdQQTdEMUtySE80NmxvUjNqYm9WTVkzd0dDdVNia1kwSmI5LVJ0VVpwMFF4Y2hmNnFhUVFjdzhldVFKOV9ha3dWNlFYTUEyYjdxNXA5V3ltTTd1YzYxd1ZYZmViUXN5Yll4dXlKQi1BM1lwQjc4R3lIQlVpV2pXZF9Idlh2amZ4b1pDQ2tiUUxhR0NNS0p3?oc=5",
-          "publishedAt": "2026-12-06T11:47:54.000Z"
-        },
-        {
           "title": "West Point Professor Says Academy Fired Him for Wanting to Teach the Truth About Climate Change - Inside Climate News",
           "source": "Inside Climate News",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlBvNnp3NUJ4VFRVamFEZDE1T1VkOVpBWElNLUgxaU1EX19tVk1EU2JLLXFieTlpMk04aGJSVWRCVmtrbWtlWXNfa2dld1RaMWFfX0dLakF0TFpsQ2syYmI2NnE5S0ZSNHpZbFdkaEtVRS1pNEtEa3VrMVNsRGVJS1Njb0o1TWpRbnVRMmplQjZydmNN?oc=5",
           "publishedAt": "2026-12-02T10:00:00.000Z"
+        },
+        {
+          "title": "A West Point cadet drugged his girlfriend to force an unwanted abortion. Then he went to grad school - AP News",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcW1YekRsTGJuY3pvNUlQQ3pUeE1QdWZELTZVTWRDdTdyVVFNbXluOG9uQVhaaVBZRzlYMXJyMXlzdjVlanZFNXZIMnBoQXFWTnJSNG1Jd2M2eGI4dGRXNjV6ZExIREFUQjJXT0hyWlV4a3VRandKNEVDTXhhVU1hTXpNV0gwODBodmU4cDVuTU5aSHN2Y1lmbFdoNEdBeHhlaVgyRWhfWU4wVEk?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z"
         },
         {
           "title": "West Point modernizes Thayer Hall while preserving historic exterior - Army.mil",
@@ -147,10 +147,10 @@
           "publishedAt": "2026-12-04T21:22:31.000Z"
         },
         {
-          "title": "A West Point cadet drugged his girlfriend to force an unwanted abortion. Then he went to grad school - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcW1YekRsTGJuY3pvNUlQQ3pUeE1QdWZELTZVTWRDdTdyVVFNbXluOG9uQVhaaVBZRzlYMXJyMXlzdjVlanZFNXZIMnBoQXFWTnJSNG1Jd2M2eGI4dGRXNjV6ZExIREFUQjJXT0hyWlV4a3VRandKNEVDTXhhVU1hTXpNV0gwODBodmU4cDVuTU5aSHN2Y1lmbFdoNEdBeHhlaVgyRWhfWU4wVEk?oc=5",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
+          "title": "Dual Use in Space Series – Introduction - Lieber Institute West Point",
+          "source": "Lieber Institute West Point",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YZlNKSXAxV1FVNFFfVDg0R2tZV3cyeXR1d2FSRFNGWFpsRXBpdmk5Q1NnS1M2clh5RG45Uk1KNGxVWGxOLWx3SS1YWmlTYzF3RUZoWFpmWTZVR0ZJYWptdWJLY3ZlQkVVU2J6Z1ZLQkRJdw?oc=5",
+          "publishedAt": "2026-12-07T18:20:07.000Z"
         },
         {
           "title": "West Point Modernizes Thayer Hall While Preserving Historic Exterior - United States Military Academy West Point",
@@ -185,10 +185,10 @@
           "publishedAt": "2026-11-22T08:00:00.000Z"
         },
         {
-          "title": "NorthJersey Events - Fleet Feet Northern NJ and ASICS 4th Annual Holiday Hustle 5K Run - Bergen Record",
-          "source": "Bergen Record",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEFGN2Y1elllUThTZVRDLWN1Y3ZFRWZXTTN1LUg1bTNPOTJ3MEpLRlhRSEYzNEd1LUYzejRFNHU3MWhvR2IwTlVfSUlTOGFneHNRTHl5eXB6Zk9XbzJZazJHZ3ZlcmFqTUozbWFFUEVsMGNSRlk5NjFpcERzYThaUlR0UWlsektBZXR0NS1IS0tMUlF0V3RBM1FLcmpadmRsSk80bG5OUldBdDliYXVYWlVCeDBncXpfbzYybUFyeWgzU2ZBZWdYS0pJaWstOGQwNVdHSkNBaVJzZVl1MUpqWg?oc=5",
-          "publishedAt": "2026-12-04T05:57:41.000Z"
+          "title": "2026 Patriot League Men's Lacrosse Championship Game Preview: No. 1 Army West Point Meets No. 2 Loyola Maryland in League Title - Patriot League",
+          "source": "Patriot League",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZ19wNG0wRjhKMWZvTnR5aWk0eTRoSnR6OW1JdkduVGJjM1dFUEs1YURLS2ZOcjg0YUxsUGl1QzFhOHFCWXFfSExUeVV2SkJWYjRQY2xyZmFIalJZelJqN1BwVzZwYXNUYWxoYUYtelNLVlpiUWJxM3NuNTFyYzRWcHVCR2RTdWNKMHNxZnphc3BMUHFJS0h4b3Q0RGQwWnFRVF9qLUtsV0NtUG5OdEd4dlRacU1wNnZhcU9TMTdldXJkOTZzdjlmcVIxT3ZUUy1tZ011NzBjM3RMdVRKaDg3RGhob3ZaN0hOQ2tla0hjZnd2QzdqX1BKc1Z0R0I?oc=5",
+          "publishedAt": "2026-05-02T07:00:00.000Z"
         },
         {
           "title": "Fox Sports To Honor U.S. Military and Veterans During Special Broadcasts at the U.S. Naval Academy AND West Point - www.navy.mil",
@@ -205,34 +205,34 @@
       "sourceUrl": "https://news.google.com/search?q=Pittsburgh%20Steelers&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Steelers snagged 1 of the best free agents in $36.8 million deal - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMzV2ZEJuY255U3QzX1VLSVlmelU2R29GSlFZd1o1N2otN0Y4eFQ1OEZGbFMwMUJDYmhqWDBJbUlLZWtzZGtpaTlmLXcwbV9lWHY0LVpCUnI4S2dRcTl3cHFxOWliOGRGOEdXakRWZzh1dkx6R0dPLVNlMXVncy1ZdHZxVWs1ODNB?oc=5",
-          "publishedAt": "2026-12-04T00:26:00.000Z"
-        },
-        {
-          "title": "How to watch tonight's Pittsburgh Steelers vs. Houston Texans game in Week 13 of the NFL schedule - CBS News",
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0tZdG12SDR3Sm1HYzJ6ZnFRYS16Y1RzNE5wcVNoWFZCTVZLRUhjTTZpM0JUaUx3TTZmUi05ZGdiUlVvUTkyemNzODM1dWpnX2xrdnY1ZmNXc1JNMW1sVHRMZmUxZ3NFUUF4N2dMcE5KVV9oUEhDYktSaHlHRVpnSjJVY0JBeVRjYVluWVIxY19uLXpYNFdGR2xBR2N5Ti10dm1udjNuTF94ajV0NXdjcnJtSGI3M2taN1dwb0dkZw?oc=5",
-          "publishedAt": "2026-12-06T12:00:20.000Z"
-        },
-        {
-          "title": "Steelers make roster moves ahead of Texans game - Steelers.com",
+          "title": "Steelers beat Texans, 13-10 - Steelers.com",
           "source": "Steelers.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmRBMXNvdkR3MnZMVEhDeUNyNHBKWVRwM2Y5T1RvRmpJXzc0RUJmV3VqelgzSFlEN3RkNkpSYUstOVF6MWdKZjdqY2ZheWVUM3pqckNpT3pVMDljMzl4YUNHakRUX25WUTdXaGZkeUFNMVhZUGdkOU1iWHc3QVJfVHVESQ?oc=5",
-          "publishedAt": "2026-12-05T20:47:35.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiU1NKUFgxSWM3T0ZtaDhKRGZkdkRpSWpVWm9qTE1ZaVVWamJZaWFPNTB1eno4RnV1MXZYYlZaeE5hMVd5a0stQklDVmpyLW1QaElob09vTFQ3cjFreHc3TW1aS0sxcnc?oc=5",
+          "publishedAt": "2026-12-07T05:40:36.000Z"
         },
         {
-          "title": "What to know about Mike McCarthy after Aaron Rodgers, Steelers drama - USA Today",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSW0za2hFUGRnTzlUN0psUWh3YnA0R1I1N195ajNYdkZTLVc2dk04eFR2cHFaeGdhX205NDNtc09kNEpXekZCMnpFTTc5cE1DYlBDakNtODRERUhxMWhxeTlTNU52Q0J2Y0FRMnppUWJJTEdMZXUzLTRrVmJaZVBYZ2ZoVVVkRFRQaE5JRFpNMEt3aGRFcjVjSGYzVFlBdGRmZWxQUzFYaGtTcmlhMFA1dm9VLXdYX01vb1VJ?oc=5",
-          "publishedAt": "2026-12-06T10:55:00.000Z"
+          "title": "Cowher Shares What He Learned After Recent Steelers Visit - Steelers Depot",
+          "source": "Steelers Depot",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFRZbVZKWWJJODJDNUVvNzZYYmVOR1JNUng4Q0Y0Q0p4Tlc3V1NNaHFtencyMDZfWVRJRXA2czkzdWVHaDJ6M2VaXzhYbWhjU1MyM1dCWDRTYUZ6YUV0VW5lOG1OUHI4QzhySDVoRlpyUnBjMkpuVk9BTGdSQ0pOdjdtcGxkUTRCXzdjX1lMWjIyMHU4QWY0?oc=5",
+          "publishedAt": "2026-12-06T16:25:20.000Z"
         },
         {
-          "title": "Steelers 2027 Mock Draft: First-Round QB Heads to Pittsburgh - Sports Illustrated",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlVtQjZhTUxBem5LTjNyYnE2Q2x4ZHpuOXp2OHNmQ3BiWUpTNTNMRmd6TkliUmcxWnVpYTRSaWVWQXgxMlJqRmFzdzZfaFUtVjVXUGhqNUJrRkVRYWJnT3UxSDB3cEIyMkUxdU9Lc2NHTFgyM1lLamxzaHhDNUQ3Y0tEdkRhS2xlcWJhZ0k3emNVWGtaYXMzblBsdXJUVFVIWWk1UGtrSTFzbUJ3ajF1RjMwbw?oc=5",
-          "publishedAt": "2026-12-05T16:00:01.000Z"
+          "title": "Trump praises Steelers' Mason Rudolph as QB leads team to second straight win after Aaron Rodgers release - Fox News",
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbU5DN3BHTHduNWN6Q01HRkx4VkZGN3ZHRG82MnZnM0VHU1ZYMm51aFRLcEUybVBZaUx3dFV4VUhrVXpHSUV1dFBsVjF5ekctLXd2RXdkUGVwazF5NkdVV3FRZ1hRWFo1N1hzYzFIUXBnZU1xeks4MEpoU3VGNW4xRWVoVlhTM2tjaFNxSVRVcGV1XzRncVJ4VER5Y2FWWnZSWnNiTGVZaHlPZUhNcnc?oc=5",
+          "publishedAt": "2026-12-07T17:34:08.000Z"
+        },
+        {
+          "title": "Texans vs. Steelers highlights | Week 13 - NFL.com",
+          "source": "NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OTnoyWlN2R1JIU185a2hHWVIwT3Nfd2Iwd0ZDWVBWZllIdVJrZklLbUpBY1Q4aGsyckQxdElUd1FfY2ZuQnpBbVk0aEo0U2EtSFIxNTFaNUstQkdCWXlVRDM0Z2VYb1p3Zy0yZHJjMEh3Zw?oc=5",
+          "publishedAt": "2026-12-07T04:34:58.000Z"
+        },
+        {
+          "title": "“Aaron Rodgers Is out There Seething,” “Looking Dumber Each Day”: NFL Fans React As Mike McCarthy-Led Steelers Go Up 2–0 Without 4x MVP - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEZmblAwcmR0ejZublNkSGMxVGZHMHhsaUQ4MV9OSVNZNVNlaFZxc29kalJQOWlHd19qVDgzMFpnNzR1THhEdGVWNS1PT0VEc0pBR2VmYlJxT3J1aGNUOGlmTlctam92c09jdFZqUHZBWVhucGFtSnhWZEhhRnZvU2JtMS15YUw3aHZHcDZUcjZteHkw?oc=5",
+          "publishedAt": "2026-12-07T11:32:00.000Z"
         }
       ]
     },
@@ -243,34 +243,34 @@
       "sourceUrl": "https://news.google.com/search?q=country%20music%20news%20new%20releases&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Album Review – Wynonna’s “The Hard Truth” - - Saving Country Music",
+          "title": "Dolly and Ella keep the country airwaves humming - Madison's Country Q106",
+          "source": "Madison's Country Q106",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWVNU1Zjay1wUTdwSG9wc3kyVkdxMTRURTRVVTc2MVJZVHBlWjl1NTVzYWg0WUFBeTlVVjBfZmx4UU1rU1ZqQ1B1R29RNFBFb3ZxQXY2aFpKRTVmckgxZ25RUE15RXdQNUFRblNONWVjdXZSRGFYbWJHUmZ6QWtaVFJWeElzRnZh?oc=5",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
+        },
+        {
+          "title": "New Country Music Releases - All Country News",
+          "source": "All Country News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmS2U2U016RHF1UHNRZjkzT1BqV0oyMmNOS3RyQVh5XzJvOHBVamdCMzBLUExQMjhoMmh1ZUdiZE1uOFEyNmRBYWtRa0xvRWtZ?oc=5",
+          "publishedAt": "2026-10-13T17:33:24.000Z"
+        },
+        {
+          "title": "August 21st, 2026 is a Busy Day for New Albums. Here’s Your Guide - - Saving Country Music",
           "source": "- Saving Country Music",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SSF9fX21EVXlrb1NWc2FMM1FuWmk5RmxNUkhKLVh3SFk3UGtwMVpBZmF2ZTBacEdRMDNFbjhiT0hTLW51X0c1VERueGRodlhfVFZqU3JzT3FJVkpZa1dPeHlVQ2k2Uk1sYzlGUk05bWdHYU8tb0pz?oc=5",
-          "publishedAt": "2026-12-04T19:40:35.000Z"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmtUNURvYmpOZk5uSTA3SlNPc3VTR0kwOTh0OGEwcDBUOUxXVGVqSnEwN2RFbVBvMWhhVmRoeWJqV1hxNEczUVRRRXJyYk1qenB6cEc2cWZXU3JIamlXZjA0LTE3ZmM5YWtkbUZBQWMzRFNaRFNodzFXRnJYZE5GLWg3eVZJQ1hxeWFyemJzV3NHM2xxWlV6aVdB?oc=5",
+          "publishedAt": "2026-08-20T07:00:00.000Z"
         },
         {
-          "title": "Alan Jackson Releases His Historic Nashville Farewell Concert in Full Just Days Before It Makes Its Primetime Television Debut - American Songwriter",
+          "title": "Tim McGraw Revisits Don’t Take The Girl After Country Music Hall Of Fame Induction - Noise11",
+          "source": "Noise11",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiVXZFM2ZDamxkbEpmNXJEaS1JOXV5SGZPcUg5MWRoU3dNV2NaT0R3emxUcmZhNzhQWFRHUl9hRUhMTkJDdTBUa1IwSTl3ZGZROG5hYWIzT3hfR3hGVnFxb0FmVnhqNkpwWlNuZWIySEtCd0l4VGdfSDZnSDFQUQ?oc=5",
+          "publishedAt": "2026-11-19T08:00:00.000Z"
+        },
+        {
+          "title": "18 Years After Its Release, This Country Radio Classic Just Joined an Exclusive Club With Only 22 Other Country Songs - American Songwriter",
           "source": "American Songwriter",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTGxTR3A5OEIxOFJTUFI0UEQyMy1OUzk5V2VpMUx1TTZJUm85NDFLQy14akVxUXZfU1d1M1doRGJncndrNWtORVJpeUdhcHhrdk1KdThxT29PbW42M0N2VzhuUjNFLVBRNk95SmFtcXlpazcxd1JfT1dmYURNa0hWQjZQZGFoY0lERzFaMkRuX0N2WlNVbzJaRFlMeFdBeUZZcE1SbWxDWnhsdkdvd2pyMVU0S21xYmlWTmk4Vjk4cDNNektvM1lxXzBmbnBVSGdZN2NscHc1QU9pakR5dExjZjd1dnFKWl9wZXEwVVRKWQ?oc=5",
-          "publishedAt": "2026-12-04T15:57:32.000Z"
-        },
-        {
-          "title": "Dolly Parton’s Sister Stella Releases New Album After Eight Years - Parade Magazine",
-          "source": "Parade Magazine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUF8teDVEV3lQQ2NOT0ZDYnUxU2U3cm9NcEkwVUN2anBMR2hxUmp4TG5zMmRyNFFMXzgwRUpOYmVVM1NEM1I2bnkxSDVHT1NCV1l5dExWUDJ6YXJrQ3N6ZE9aTWtxNGtBTVBfTHRRYmdmYWxabktCUXJtR1FHWVhQUnRielBGZ3NISFpBT1VCTFpCZw?oc=5",
-          "publishedAt": "2026-12-03T20:16:54.000Z"
-        },
-        {
-          "title": "Morgan Wallen’s Chart Run ‘Got (Even) Better’ in 2026 With a Playful Kiss-Off Song - Variety",
-          "source": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNTlXT1BfamsybTEybHA3d25OelNNUXU0WDVucWN6OWdXT3hxT3ZqM0gydktRT1FRbzVsdFhRVVRVYUlmbDd0ZGdEOEQzNlhweHZuckcxMUFpb2NqZUg3UTBYemZDQzVRd1BzV3hUZ3cwNlRrYmpZdGNQOWxCeTRxRWd3VHNxVE84MUhIdA?oc=5",
-          "publishedAt": "2026-12-04T19:00:00.000Z"
-        },
-        {
-          "title": "Alan Jackson Releases ‘The Last Show’ Live Album - uDiscoverMusic",
-          "source": "uDiscoverMusic",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BWW84RWNJcTl1UW5MbC1NdnRaU0lrVzloZ1dvR0NxYV83Rzl1NTdVXzE4aFZybTZHc0xwT2gzVUgwLVZUNFFfRE56Z1F4dTdZaUVidlhiT0NjZDhsRk9OWXphOWlpS08xNFk1YnN3akZEU0NWS0NvTG1Haw?oc=5",
-          "publishedAt": "2026-12-04T17:50:14.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnJsREd1WEVnRWRCYnVZcUZhY0VjWnNZbUxCcEJnQi03RE5SME92SWQzSFFwaDFvZ0pnVjdFYTlXRXhIMHdFLWUta0ZDV3Y4cEduQWRPaVhyWnZlRzMxZ1hMLThwQ2NnNVFrT29UNWNWUzAydExHc3RiOG5nX0hWUndUcDRjc1lvNEdTT0JMakVHcFBwQW5oeE9VTFVDUy1ncjlGZ19jZ0xfNXlNNXRyeWxTWDh0Nkt6UktBWDdBQmRBeVdlRDFScDVQWEdwUVBFOEphUndrVTZZanQ3eUZocG93?oc=5",
+          "publishedAt": "2026-11-11T08:00:00.000Z"
         }
       ]
     }
