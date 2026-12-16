@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-15T07:41:18.631Z",
+  "generatedAt": "2026-12-16T04:45:22.883Z",
   "mode": "Scheduled refresh",
   "markets": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": "$697.43",
-      "change": "-7.86 (-1.11%)",
+      "price": "$688.57",
+      "change": "-8.86 (-1.27%)",
       "url": "https://finance.yahoo.com/quote/SPY"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": "$485.31",
-      "change": "-4.90 (-1.00%)",
+      "price": "$477.56",
+      "change": "-7.75 (-1.60%)",
       "url": "https://finance.yahoo.com/quote/DIA"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": "$631.80",
-      "change": "-8.77 (-1.37%)",
+      "price": "$626.53",
+      "change": "-5.27 (-0.83%)",
       "url": "https://finance.yahoo.com/quote/QQQ"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": "$332.67",
-      "change": "-5.98 (-1.77%)",
+      "price": "$327.68",
+      "change": "-4.99 (-1.50%)",
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": "$428.19",
-      "change": "-11.72 (-2.66%)",
+      "price": "$422.28",
+      "change": "-5.91 (-1.38%)",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": "$362.57",
-      "change": "+13.40 (+3.84%)",
+      "price": "$366.18",
+      "change": "+3.61 (+1.00%)",
       "url": "https://finance.yahoo.com/quote/TSLA"
     }
   ],
@@ -53,34 +53,34 @@
       "sourceUrl": "https://www.npr.org/sections/news/",
       "items": [
         {
-          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "title": "Supreme Court denies Washington teen&apos;s request to ban trans athletes in school sports",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-          "publishedAt": "2026-12-14T22:01:23.000Z"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "publishedAt": "2026-12-16T02:03:40.000Z"
         },
         {
-          "title": "Brazil&apos;s Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "publishedAt": "2026-12-14T19:04:49.000Z"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "publishedAt": "2026-12-15T22:37:17.000Z"
         },
         {
-          "title": "Cosmic ray neutron sensors sound like sci-fi. They&apos;re real and a boon to humans",
+          "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-          "publishedAt": "2026-12-14T14:33:06.000Z"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+          "publishedAt": "2026-12-15T22:06:56.000Z"
         },
         {
-          "title": "Breaking with Netanyahu, Israel&apos;s new government launches Oct. 7 inquiry",
+          "title": "Saddam Hussein&apos;s interrogator reveals intimate details about the fallen dictator",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-          "publishedAt": "2026-12-14T12:42:40.000Z"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+          "publishedAt": "2026-12-15T19:10:20.000Z"
         },
         {
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a &apos;hearing&apos; for Lisa Cook",
+          "title": "Takeaways from the Trump-hosted G20 summit",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-          "publishedAt": "2026-12-14T12:02:02.000Z"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "publishedAt": "2026-12-15T17:01:00.000Z"
         }
       ]
     },
@@ -91,16 +91,22 @@
       "sourceUrl": "https://news.google.com/search?q=U.S.%20Army%20military%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Buzz off: US Army wants uniforms to repel insects - Military Times",
-          "source": "Military Times",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmU2bjBlU2RiTklYRkQ1Nl9PdnFtZFFsakYzS2kyWi1xZkRRalhQWEwyZmlnbk1qUnpiTWRPS2Y2VGp2cmhqakFRNXZXd0ppcVR2eGY4bUpZSmdfWnhHZ2J3NEZUbEtna1pycVo2Mm1jVlBvMWFCbmNVajNSMzkwNFAzOUNNcTlOOVNYQlc1emhQeDl5dFNpelBjUFNCVF9UNUt5VWRfUWdULTlhS1E?oc=5",
-          "publishedAt": "2026-12-14T15:56:37.000Z"
+          "title": "Army cuts training as service is short billions of dollars - ABC News - Breaking News, Latest News and Videos",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQam1CQnl5Mmt1ZlRVNDJINHgzRlI1cm1Jc1J4WGJNblNoVVVGT2gwWEpKLXJ3M2R1RnhBZ3dFQVU2aFRrV0UzR1lMNGltYVc1ZGl6cF91SGdVR1h5WmRXQzBaR3Jwb3RyUmxLZXluUkhxLVVwb2ZoMnE5QmVoZW1rLXZGdExBeXJnenlLaXdtOV9MWE94cUNuRUlSS3JFZ9IBowFBVV95cUxOTjVTRHFkWFpPZHVmeW15b1pPM0J6RXdyN0tCVHJ2N2lzd1NzX2dyaF90aWZ1TXFwTkZkNU40b3pXQXQ2X1QwYjA3dzdfbHJpTjRTWElNM0ZBY1JKX01VbFFnRl9qdnBramtBNllkNkF2NUR6SUJLX2VhWGVCYlNmbFo2S2IwYXR3eW94Rmp0dzRZSExRelhXWm9WVGpmb3pueXlJ?oc=5",
+          "publishedAt": "2026-12-15T10:27:06.000Z"
         },
         {
-          "title": "US Army missile unit once focused on Europe shifts to support Asia in latest pivot from Europe - ABC News - Breaking News, Latest News and Videos",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNODMxV0s2aHozV2pwNUQyT2tnX0poZUdxMHpKam5Ua1ZXWVFjazAxWUVsRkg4eE1LTzU4M05RYlpMcnkzOEpneGxWZ2FuVFlhTUZoTVRjSjhIbE1TTlVNaTdsMEY2aGZNWDVOd3N6SWJpS2dZUXV6d0JsLWw3VmNUM1dzdE8wb1JxLXk1ZVloNHYwMFVGZGRuOdIBngFBVV95cUxOc0F6YnhJeHVHRnNibXFSaEY1cGZkbUFVM3JrZmJ4M0tqb3V1VW1uMV9EWkR4M2xndU5Ocl9rMUtJdjVtcWlVbmlZajdXM0NuRWtZa1ZQaklPajhzVUY5MGRFeEc0dklvR0FISDhpWWtoanVMRksxdUJzZ0JDYnZ2OGpTNHEtbEtObWJNc1hfLXJJa0FMSUliX1dMWm1WQQ?oc=5",
-          "publishedAt": "2026-12-10T18:37:43.000Z"
+          "title": "Pete Hegseth’s Appointment For Head of US Army Faces Collapse - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHU3OURUUGE4VFJubXBXaEZEMmlmbnM0U1VfN1VjM1RXR0xRdGRwS0E2NUFoZ2UzSm9VWS1nOUFpaHp6Si1qckdkOEtCSHhUazBtYWowOVZ5R1VkVEFrYWttNDZwWFpJVDMyVHQyaUhNVUJZaUlrTUhxeU5DZXNSTElmUW52RmMtS2h4amdqbldmMGFpSnc?oc=5",
+          "publishedAt": "2026-12-15T17:18:00.000Z"
+        },
+        {
+          "title": "L3Harris secures $6B U.S. Army FMS contract extension - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmhMUUdzcjVMNmFNaTVqU2Jfa2JoY0VnYzgwTzVyTGhlakZMdWN5Rm9McXFrMjBNWVd6OGxfTDRFZjFUV2dJNUk1a0dlVG51eVpoLWlIeFREaXl3MFpiaHVfSEQ2T1BjLXdxZ1hDdU1TZEx0clZsQWJGaXoxMU0xTDI3VWROV2xMQXEwVnBILVhNSWptbExzYVkyQjljQk9KcUNmWGcxb2lqajhVcHR1OTBwSkU?oc=5",
+          "publishedAt": "2026-12-15T16:08:30.000Z"
         },
         {
           "title": "West Point Cadets Wore American Flag Capes at Army-Navy Game. Here's What the US Flag Code Actually Says - Military.com",
@@ -109,16 +115,10 @@
           "publishedAt": "2026-12-14T15:56:18.000Z"
         },
         {
-          "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students - DVIDS",
-          "source": "DVIDS",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWszcDd2cUhQVjZwVEs2bE5DcDdXWjNfdHl3SndTZ2VtbldIa1hzeWN3eURjbkFHYXZZMzdGUHlHX1BYR1YyUDh0UXlOVVFLQnFxMnNIcTktWTdUYjJRQm11eVRMLXVlVnNNSzNkdHZIX3dHRzRUZllPRDdDcmNCelhFWHd2eVkzdGk4RElsdzY2S2FLaW12M2ptVlcyT1Z4N2ZZWVdia3M0SmtYQ2hlcjVYZlZIdm1MZlBJTVFPdzlqVjgtS2RvTUd2ellNTWlzUW5rSVk3UkxUNHNR?oc=5",
-          "publishedAt": "2026-12-12T14:30:00.000Z"
-        },
-        {
-          "title": "Gilat Wins U.S. Army Orders to Modernize Military Satellite Communications Systems - The Fast Mode",
-          "source": "The Fast Mode",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUDFRRHI1QW9ENDc4WFhFSWY0Z2tfZTZvTFhzeF83ZDRoeWxnTVUzR2RPS1BQUTR4S2pDZGF5b1E0cTBYd2xTdFo1NkRNNnZVWXN1M1RESlBMYU9PcWd6SWlUbXBpUzJ0eV9YZVhNcFhLMTlGS0otMDhMNFp1VG9OcVo2UUN5bzNFcVBVR3ZxVGtNdndQMDVQWWhnWnFiaTg0cWlyOXo2bkZQZ1lkaXNSYVRTejU3ampwRTR5QWtGV25Od0V2NDF0LTZweWc3YUlyWmc?oc=5",
-          "publishedAt": "2026-12-15T01:22:03.000Z"
+          "title": "L3Harris static-fires 93-mile extended-range rocket motor built for US Army HIMARS pods - Interesting Engineering",
+          "source": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDFIbVRicEhmeGJIZVBUdjJTcWloZ0ZOUVUxN2NqQk9Xd3Q1OUZ3dU1vLU85cnZETW5sUWM5Y282WkowZU5GREFNSG54ZzhSTm9yUHlONXhCS0I5VkFQbjAwNndrRGNscG9OdHF2clFLbnhXX2F4OUE5cmQ0aWtWYmU3ODI3M3R4amxfeA?oc=5",
+          "publishedAt": "2026-12-15T17:30:00.000Z"
         }
       ]
     },
@@ -129,10 +129,10 @@
       "sourceUrl": "https://news.google.com/search?q=United%20States%20Military%20Academy%20West%20Point&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Army and Navy Students Spend a Semester at Their Biggest Rival's School in a Unique Tradition - Parade Magazine",
-          "source": "Parade Magazine",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tdl9vZExOLUJEQUFOMUMyZm55WWs4V09LdkdtcFVaSHNoQlRBaW9MMjRwXzVTUDVqcWtRandzdEZhN3JNZUpCdFpKbFlRMnpNYVVNMG4wOUNHUGE2ZVJoblJUM2ZlbF9VVU5wWWF0UlVLdDRKemJpTDgtSE40dw?oc=5",
-          "publishedAt": "2026-12-12T16:26:00.000Z"
+          "title": "West Point Cadets Wore American Flag Capes at Army-Navy Game. Here's What the US Flag Code Actually Says - Military.com",
+          "source": "Military.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPay1ZX1pTUjRHOWVnTWhLcWV1MWJqUnF6eFdVVjlNU3BhaDBWbnJXNEg1cmZ4OHpvazNfSHV6TV83UTJkUUJkVnlfWjV5Vmw3emR2OGJOQWczOXAycnVqREUxc2d6bXZ0YTJFa3p6d3E5SkFvX2FzME5ZaWVXenVmOFlhTWU2OFlQRktCUjdnTGxRcHJjRk1EN2dvdlVhMnhhUDZTMEo5R2k2WVdKMExIRDZn?oc=5",
+          "publishedAt": "2026-12-14T15:56:18.000Z"
         },
         {
           "title": "‘Today I See Warriors!’: Pete Hegseth Is Fired Up After West Point’s Army-Navy Win - The Daily Wire",
@@ -141,22 +141,22 @@
           "publishedAt": "2026-12-13T15:40:48.000Z"
         },
         {
-          "title": "Dual Use in Space Series – Reconciling the Dual Roles of Military Astronauts: \"Envoys of Mankind\" and Combatants - Lieber Institute West Point",
+          "title": "Know about the academic program of the U.S. Military Academy at West Point - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDR4NExtbllscnpWLUlKaWFQckpDUnJNZkpseUdKZmliZ0F1R0ItU0puOFZReHB3MHY5YnRZaGppN2pRekQ2NkhUMmljZWc0Sy12RVFfZGl2U0FYeGIyLS1WWVFMRUlCYU1OOGhDbDFLcjl1dUJwakk4WXVtdFY3TFJlbFBtYnpDRTJN?oc=5",
+          "publishedAt": "2026-12-13T08:00:00.000Z"
+        },
+        {
+          "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL – Part I - Lieber Institute West Point",
           "source": "Lieber Institute West Point",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUJKWjBkdS02UmFvTUxrNXo1MEpKSFJYd2lVV0d6QWNuYTFWMVZweXctTWNtcU0wdUUwd1NKWGJMazktYWhmeG5CNmNPS2JGMWRkMjRNSFp2eUJfaFljTFZnOVZIbjdaM0lXSXFGS01vTGxiVGtxdnh4eVRtYTR5bllrbThYYnJNVVl3RUVZZGlLajJweWJHMU02RDZOSlk?oc=5",
-          "publishedAt": "2026-12-14T20:48:12.000Z"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONG1oT3ZFY21BbTdkZlNVdE9HY0U2dnJWcTNBd1FrVm8yN09OQThNM1hybmZHakNOVUZKOWt6UXdoZFB3TTBUbGFCcnFlTGlDWDh3dHkxSzE2cFRNc3FUR0dKcmZ3SnBSbTF0MjlmZWVBZlRkOXlWeW5wZVhmUTdnVVB0RmRNY0JzU2lBaDBCaEFMTC12bWFnWTkzMU5xUQ?oc=5",
+          "publishedAt": "2026-12-15T20:44:57.000Z"
         },
         {
-          "title": "Class of 2027 cadets receive branch assignments - Army.mil",
+          "title": "West Point modernizes Thayer Hall while preserving historic exterior - Army.mil",
           "source": "Army.mil",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVdHQ1l5cWZ4ak1IcTZtRG85VUxsOVhobGxGU05wMWliZjRDZGhybWdDZXZOamNndXNMNmh0cFlVRmRYNF9rUFNpX0V3dUdIeE9LemRvTmZMMDd2WlVHZ1k5VGhEeGJDb0YwNEF6Q2thQndFWU1lc0Z0d2M5MFZRUXRjVDZQbmtBZDVB0gGQAUFVX3lxTE1kUjJTekp3Q2l6bXpRMUNCN1VTSXNKdU9CaEE4TC1QcXpMZ1lGdlAxeEJBMlZMdkZLdEpJRE85NVJuX1VmNkxFa29aalIzSDZPYnFIV3RtdjFoSkxqUG5MZFpJWm85Y3pSaTVPY0NSQ21nbDZiZmpXVm1RclVhdTl4NXhQanQyTXc1eHZsdFpCVw?oc=5",
-          "publishedAt": "2026-12-08T14:19:17.000Z"
-        },
-        {
-          "title": "US Military Academy officers-in-training receive their branch assignments - Stars and Stripes",
-          "source": "Stars and Stripes",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazNDcEZmUlVRWG5HdlJBMm55aWcwYmNmQnJrZDdkLTlRSktkMy14YlhVekF5a3ZPbGxCa3BFNmpRSi1HbFhHV05CSlVYRGY3bWs3Ui1nNG13TzZjRUg0ZWxpdDFJMUk1MHNJQnFmX2U3YkZnUFJndGNPYjk1b3dva1FDb2ZVRnc1N3ZzYTN6dw?oc=5",
-          "publishedAt": "2026-12-10T21:01:16.000Z"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjluUml1TzVvZzlNRU9XbVBfQTV4bjVxcHJrOGNmMzdHVlhQVFRrUXdXcVR6N3N5WmZqamxoSi1oTEdyX1BQSzhiRHhJSVBDRm1JWkVTUDRxVFU1V21TNy1nX2U5SFZkdW5WN2xFU1Njd3cwTzFMblQyV0NrWlc5VmJ1MWVMbzhBSVNHS3l3VTZQdVdrQ0NWUTBud2dWbHZzMGhXZXc3Y9IBrAFBVV95cUxQN1N1ZUY0Rm1jbG9BVGFUQzlJcV96c2l4MTJrSzBvbDhWSUo5cHpPQU9mLXZ2dE9Ca1VMYkNDTmx1OFVHVi15RTdocHJ1S3hRRmtpNVNZd2R2TzJ5bWtobG5mQ0g2Q1RVZ19oOGE1VzFiTU15RXA1WDNkOVlISnFZMUtLN3d5U0FRQ1pMN2J2bjhvRzYtd09ySWJ3QlBwalhCV3BGQmh3QURFSGFL?oc=5",
+          "publishedAt": "2026-12-04T21:22:31.000Z"
         }
       ]
     },
@@ -167,34 +167,34 @@
       "sourceUrl": "https://news.google.com/search?q=Army%20West%20Point%20Black%20Knights%20sports&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Army to play Virginia Tech in the Freedom Mortgage Military Bowl - United States Military Academy West Point",
-          "source": "United States Military Academy West Point",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnpJcGl6NFpTTm1KYTJsYkdMdWJ3WDNvcWFNU21ZZGhUQmZaem1kUG1sRzhfWjRlSk1mTW4yX19hS0N2TWNKNmZGODFBN0l2TEtlblZCZ0lUUzBZQlR4Y3dEdzA3cm50cnRHdlVkanQ4cHZtUnpLRUpmTkY0VUxUTXdFTEl1Q0ozak1qZ2tnMzFmWmVMaVJiZFU1Y2FrUTRrTkhLeV8tN2VWOTdjdTJabmwtX2hLaERRYkdFTzIxMA?oc=5",
-          "publishedAt": "2026-12-08T19:47:01.000Z"
+          "title": "In a college football world gone mad, Army-Navy reminds us what really matters - CNN",
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5veFd5ZXlCY1E0YmZPVVVyaVlVTGY5bDNLYVBVT1FkRUM4eWJfME9TX0M5MUNLZ1o1VVhRYTNuNEsyVXZ5d0YtMXBfT2JwWkNYWllHZ0dmdGtONl9PNS1QZQ?oc=5",
+          "publishedAt": "2026-12-13T03:32:00.000Z"
         },
         {
-          "title": "Army’s Jeff Monken asks ‘isn’t this great’ question about NIL after beating Navy - Yahoo Sports",
+          "title": "Army Wins the 127th Army-Navy Game presented by USAA - Army Navy Game",
+          "source": "Army Navy Game",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjNkUlMzYThkWlZiX05tTi1zMFFvSV9tZ0pkdUhQYl9ucWNlaWlaVGFVcHE1cHBaalVZN0I0VmtBcHJvcjd1WkJfYlYtLUd0bW9kNW1wUEtTYTd0cGZzakdTX2xWQ2xhd3djUkxPU2podmllRUxkSWNtOENXaHdCeFJGZUtrR2ZTZXY5bXNLZG1iU0UxMlJHUQ?oc=5",
+          "publishedAt": "2026-12-13T02:05:04.000Z"
+        },
+        {
+          "title": "Army cadets display hysterical 'communism' sign ahead of game against Navy on College GameDay | OutKick - Fox News",
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGdCZGtKR0R1VmJibGcydkxEbUFRWHlEWjJsMmhhRklRN0lJMUdscVMwTHJULWlQVHJvY3NzckpTTUdYOTVyYVBsWjNoUTc1WU9kVnJmalBxZ1B2alZjd0RZUWd2Y2tjVDMwWFkwT0lqeVVvMmdkZ2R4Q3hVeThlUnRyMklYSWN0cWNOMElKRlZaSUNTRV9CbEpRTXBHaEtONG92TGsweUw2SnhvczFLZmlleU9lMFE?oc=5",
+          "publishedAt": "2026-12-12T19:29:02.000Z"
+        },
+        {
+          "title": "Army waited 1,099 days for this moment. What followed against Navy was unforgettable - USA Today",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1BvM1pQY2YzUlphcjBubktHZlJ1UkhsT3hQM1dGdExpeWl2ODNZZ1R4MlpFUXBDN2VleVhuMXBFdGpmTEhkY09id2Zhd2Fzbmlla2ROSDZSZlg3NkJESUE3OFhzaUNqOERBNFZjaEYwVUNQclpIRE1aNUFMcDR0X2lfbnFpWGxzb0tXdjJocEhFbmU2UlRUVVhpRFFEOUxieG5OQjB5M0JRaXg3bzNaeDhYYnU0dzdOSkc4amJQTjh5T3FH?oc=5",
+          "publishedAt": "2026-12-13T02:12:00.000Z"
+        },
+        {
+          "title": "College Football TV Ratings: Army vs. Navy draws second-highest viewership since 1990 - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUJkREcyVHRyVkNWSkk5WHM0TlVjdnJJcEJUeDdTdFpCck9QRXNWOWwzcGFwaEdnVlNJdW1TUDF4VkpGcnpUSmtRS08yYUtTdGMtaWd0Z01YUUlZZEUxbzMzOE5yc0FyeWdJOURJT1hIY2Zuak1RMkFKZk9fMHpnYTVDUl9XOXJaU3VDVk5VLWdiTWY5U1E?oc=5",
-          "publishedAt": "2026-12-14T11:42:06.000Z"
-        },
-        {
-          "title": "Navy Midshipmen vs. Army West Point Black Knights Live Score and Stats - December 12, 2026 Gametracker - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHRtNm5aVWN1cDh0V1FwNldJZWw5VUx4UnVyd2FiZU5CM3U2VC1wdDUyWXJBalo3M2h4ZWtwZWNoQ01wOUU4SmZma25RSXlzSkFGenNyTmw1OUJUeHg1UG0yRDRXOUdpeU9pTXBqZWRhVVBKTjNMZC1mNHRMeUw5d21DaHpGM0E?oc=5",
-          "publishedAt": "2026-12-12T23:53:27.000Z"
-        },
-        {
-          "title": "Army Beats Navy in 27-24 ‘Slugfest’ - Sports Page Magazine",
-          "source": "Sports Page Magazine",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHhHZUZOMFZ6VFl3cmlybWV2SnJPcHMwTUQ3cU40c1dNUGhqX2hhVzBMM0ttQnpZTmg0bFZScnJ1ZndTZDZyRGF5Ym9EV3ZwR1dZUVRjdGpfdkZ2dzVZN0gyR1hFS3U5SzVwblVLUm05by1nOEVvcVJlQ2JHVWRiSG5BczZ6NFV6Q1dSQWhSdkJTLWRuaXc?oc=5",
-          "publishedAt": "2026-12-12T08:00:00.000Z"
-        },
-        {
-          "title": "ARMY WEST POINT BLACK KNIGHTS - The Rink Live | Coverage of youth, junior, high school and college hockey - InForum",
-          "source": "InForum",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSUV5UXdlb3B6R296Zmc1WU8zZzl1a2llU2FPVWtsWF9mdVBERWU4MzVVbVhvbXdJVjEwLWdIbnA5V1JMRE1leWhuY0xscWlOdWM5MEVRR3FBeURmcHgyYktKbnRXRVRBUmFidQ?oc=5",
-          "publishedAt": "2026-12-09T13:17:31.000Z"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTko0cU5RbFVSX29RNGZVb3VqTXo4TDRHQktoZzRUWnA2N1FPNHNUenFrNDQ4QjBFNERnUTFkczNQLVJ4bl9uMUt3bXhDRkFsdENmelRsQ2kyNkEySm0zZzRnSmlET0VLWTYtRWtjMzJyQi1jUXRPbXg3Y2dXX0FGRHBIZTVWTTI3bGVObVprak5qb0VEYlFXZ2VGRFNlenc?oc=5",
+          "publishedAt": "2026-12-15T21:59:47.000Z"
         }
       ]
     },
@@ -205,34 +205,34 @@
       "sourceUrl": "https://news.google.com/search?q=Pittsburgh%20Steelers&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Mike Tomlin called the Steelers a dumpster fire. Pittsburgh returned the favor - FanSided",
-          "source": "FanSided",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHdqS1pxTnVGRGN2aUZESTNPaU9HSE01NEZmdnlTLVJYenVUZFIyUTFOVmZ1aGRQWEFXd2hxbjNVbGdVdDhCNE5BN2szbC10N2pYdk9vLWVvbXdkNzVxcnJhbXZ4TTJ1Qzg0OEMtdjRfRjdza3gtTm1Celp3NF81RzlmaXNGWkdqak1IbHB3REhrbHVDOHBhU1hCX0dXZ0V1RS1RQ0RkYTUxdC13dHZGZHNrTmQ5dw?oc=5",
-          "publishedAt": "2026-12-13T17:26:59.000Z"
+          "title": "Mason Rudolph Shows Steelers Who He Really Is - Sports Illustrated",
+          "source": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0ZBSi1VZ3NHYmhCM1gybGZ4YzNPdFQ5TTZUVVRhZ2xsM0VPSHY1b1JzVWQybk1RUUx2TU1HTHU1Y0Y0UXBqWEpxLUwwajRmWkdJb1AtMHp2ZFZvcWRsTzU2bVBtU1NQamw2TFBTWE1MUzhCMTFPXzBIcVEwUVF6UHE1cG1GSlpadnN2Y1lhUi0?oc=5",
+          "publishedAt": "2026-12-15T13:00:01.000Z"
         },
         {
-          "title": "Pittsburgh Steelers vs. Jacksonville Jaguars: How to watch Monday Night Football tonight, start time and where to stream - Yahoo Sports",
+          "title": "Art Rooney II is the common denominator in the Steelers’ endless cycle of mediocrity - Behind the Steel Curtain",
+          "source": "Behind the Steel Curtain",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX2lYd1FvYWlJbE9ZbzZtRzVqREtQbDBfcnFYV1NHcHVHME44T3dUbkpOYU93TDBCa215ak10aTdlTlRwZWg1NllyaFloNTZ0aTJrWVVTX2tKajdYN3BsdUVQdHR3bUx3RHkzQVcyZW5JTXd1bXZIenpFSUFsenJyYXhHZC1LV3pYbE5QWG5RUjZrMnZwZDhoMVVKaF9odE94ODFaSHpHYW1DdWJOU3FWMndOejQ3Z0kzZzlsYmVOZVZ5d085a2JPazR5QkQ3YTlabVRtamx5MFpjeGFvVVZPRmJWalNHSTlOREM5dlhn?oc=5",
+          "publishedAt": "2026-12-15T13:00:00.000Z"
+        },
+        {
+          "title": "Jags dominate Steelers, move to brink of AFC South title - ESPN",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTJIWE5nWUUzWXYtQXpNOVhVV2k1ejZyclFqelJfQXNBWkFHNHh5aVVTd0U3cGREd3kwWUc3YzBJaG9OTWhEcTBMOTNlb3hWWVFyR1oyU29RMElUaV84THJUdy1XeXZPU2xheG1zU0txVk1wd1hnS0lidkFUOEJINlBHdTVwWF9UcXBuNlVoeERKT2JMQ1JNeFVvY3dpR1dJMGFUOQ?oc=5",
+          "publishedAt": "2026-12-15T04:14:00.000Z"
+        },
+        {
+          "title": "Jaguars’ Trevor Lawrence placed in NFL concussion protocol after win over Steelers - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVc4VmduRFphTXFpV1ZMT3IxSUJEVHMyN0hvRVQzRU9hY1dwTF96WHpVN3hQVEZXYWlSZ24ydDV2T3o0Nlo4Mld6WmhQaHZ6ZkFJcUhicjZUcXBUck9Ycm9LZDVaRHNTMzFvWnRrNGFsWHlLOThCa2c2eWpJZHlsUUN0VlZGVG5DdFBaalZMY3c2WllPLXVQVWF5bHNUVFBORXVRXzVtNDlOZjVwLXZBOGZIUU0xSktKNjByY1U0NUxTdDla?oc=5",
+          "publishedAt": "2026-12-15T10:10:00.000Z"
+        },
+        {
+          "title": "NFL puts an end to the mystery surrounding the Pittsburgh Steelers' upcoming game against the Carolina Panthers - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQb1NIUkllNk12bFNoVEE1SXlmV1NyUzVoMmZTQ1dLbkx0LVdYX2dianMxa1d5c0RRUnNKTnpWS19xR2tnellRRmg1SjdGamxUUkFucUp6N19YMVQ1SWFPaGRtb3hJaURMQ2dqNWhEU3llOEhCNG9GVXU3OTJ4ejREaHFtM0Y3WDFXUmUzVjY5bGx1a1ZrNWtWb1FqcVBEcTBCX0x0UEFRbkhzVkE4V3JnRkN2dEJSSEFRekpIR1VVakJfVDAwYllweEhiWnJRVlBiNG41SmpiZEczNzVJejFXVXY5XzRkaG5DMGJfSGU2blBvTEI4c3VVVWduTlB5QQ?oc=5",
-          "publishedAt": "2026-12-14T15:31:00.000Z"
-        },
-        {
-          "title": "Can't-Miss Play: Rudolph's 54-yard deep ball hits DK Metcalf with Travis Hunter in coverage - NFL.com",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTc4YjJDV3VrM1UzTnhFdTJ5bEFEaFk5QzFMcUx0MDlmU0s3RVp2RVMxMEw3NDdiMHNDVHFta0VlZHdOcGF5THFPeWxqUkg1dXF5NnJxa2lEdEdiUF9NaXFsMUZwam5GUHotZzFkaHlMVWRSdVd2MXRXZUxMMWpPSmdLWXEzdHZZdHQxM3JJbU5kdEdJX1gxUU1ELWlpeTRZNnd2RzhQY2tEekd6VU1jR2hFRkxIc1Uw?oc=5",
-          "publishedAt": "2026-12-15T02:18:25.000Z"
-        },
-        {
-          "title": "Steelers make roster move ahead of Jaguars game - Steelers.com",
-          "source": "Steelers.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXgxcnl1S3o1R2xjVmRzQVB2a3d3T1FzcmRSNDIydDk4RlkxcUlJWkxNLXZHZHZOVEcxUkZ1bHFib3U5dnlwRmVXSWlaR2xNd3A2Wl9YOEFWLXg3OVc1c25WQ2I1VFN4cnlhYVFlY0R3cWlVQmFnX0N4WjYwV19PQmhZcw?oc=5",
-          "publishedAt": "2026-12-14T21:00:39.000Z"
-        },
-        {
-          "title": "Ravens vs Steelers picks, predictions, odds for NFL Week 15 Sunday - azcentral.com and The Arizona Republic",
-          "source": "azcentral.com and The Arizona Republic",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUtOZi1qaVBjTHNyQl9lZkJqWkcxWC1VY096QVRiQmxWbUtha1JkX2tnT3R2M25SZmdOZTB4V1hfbDBNWnRpa3pTeXZrZXJIREh3TWljcnlPbEQ1X1g2YkpfRTU4ajN4VE5iRXVPRWJTVkVqYks1RFNQY1BkZk5fWGNQMFNtQ1owbVpySXAwSlIwQ1lmZTdFRVJ0Q0tNVGNCMEh5RzI3NjNQcHhScTVFYlhEY2JXZUY1UEMzaFdyeWRnNVhtTjgzcG96WGktcXViR3NsMA?oc=5",
-          "publishedAt": "2026-12-14T17:37:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGhwMllBSmlZdlUyaFJGNzdNcmRyTXFiZFBqcUloajhXclNDTENkQnlBdE1LRkwtNWY0Z21iU09FTTRzRzZYeDQxTlRzd2FLd181T0ppMEh3N3kwbG5uU1NDQ2VpbVpXbGJrQzZjN0ZoU245UlEtak9TVFJZSzdwdVFCRGMtME9LQ3Rnd0V3?oc=5",
+          "publishedAt": "2026-12-14T22:12:46.000Z"
         }
       ]
     },
@@ -243,16 +243,22 @@
       "sourceUrl": "https://news.google.com/search?q=country%20music%20news%20new%20releases&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Dolly and Ella keep the country airwaves humming - Madison's Country Q106",
-          "source": "Madison's Country Q106",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWVNU1Zjay1wUTdwSG9wc3kyVkdxMTRURTRVVTc2MVJZVHBlWjl1NTVzYWg0WUFBeTlVVjBfZmx4UU1rU1ZqQ1B1R29RNFBFb3ZxQXY2aFpKRTVmckgxZ25RUE15RXdQNUFRblNONWVjdXZSRGFYbWJHUmZ6QWtaVFJWeElzRnZh?oc=5",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
+          "title": "New & Upcoming Country Albums In 2026: Release Dates - Holler Country",
+          "source": "Holler Country",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BTGIySE1JWUZYM2U1cE1yT3R4TkpzZ2ZYNGVqZTFLZzhQMXR6elEzUWFNbnZkNl9IQTZzcXo5QXhxMjNGOEw5NGpTVk8ybVNReFpfU2trM09HWXJfc21QZjVCUzJVaXpaNHlVdjdPbGQwaElGNEtLUA?oc=5",
+          "publishedAt": "2026-12-11T16:07:00.000Z"
         },
         {
           "title": "James Johnston Releases New Single ‘Heaven to Me’ Following Grand Ole Opry Debut - Rolling Stone Australia",
           "source": "Rolling Stone Australia",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3VxUXRKTHdQNWRkSU1wYjhUbERZbEVydzdvRjVCVVBqLUF2UnBJUlhSX0p5clBQWDBIb2ZHeVVSTGRZYkcyblljQnUxNkpDRHVGYkdYOEhXVlVxRXZYRlI4NUloeEU4S3NxODVvQnAtSlFPandiVm9WTzJIZzNBTWg4dUZUNk16OTE0MmlJWTBjMUlNYVE?oc=5",
           "publishedAt": "2026-11-27T08:00:00.000Z"
+        },
+        {
+          "title": "Dolly and Ella keep the country airwaves humming - Madison's Country Q106",
+          "source": "Madison's Country Q106",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWVNU1Zjay1wUTdwSG9wc3kyVkdxMTRURTRVVTc2MVJZVHBlWjl1NTVzYWg0WUFBeTlVVjBfZmx4UU1rU1ZqQ1B1R29RNFBFb3ZxQXY2aFpKRTVmckgxZ25RUE15RXdQNUFRblNONWVjdXZSRGFYbWJHUmZ6QWtaVFJWeElzRnZh?oc=5",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "title": "New Country Music Releases - All Country News",
@@ -265,12 +271,6 @@
           "source": "- Saving Country Music",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaE9jclpUaVpJWVVVSlp3bUVJQzhBR0VtVnJ0ZHRyZzh4SkhrN1d0Mm9DcHNidnRJS2NhV2xiX0RDMEw5RU1HT0xqRUY4R0hvRlNzcGJBTEMwaWpyRFB4Q0ozZWhYd3BOZkNyOFA2dHpoUDAtcFZ6X0JTaU8tWlM5dnRYaWVzcGlQLWdyMnQwbkk1RGRQX25ILTBsVDh2aWdh?oc=5",
           "publishedAt": "2026-09-09T07:00:00.000Z"
-        },
-        {
-          "title": "The most-streamed artists, songs, and albums of 2026 on Amazon Music - About Amazon",
-          "source": "About Amazon",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1lJWWEwV0JxR0NqNU5obHl1eW11ZFFwVEZQdDJ5Qk1MTGNEaVNmNkdfWGNWTlctS0NTWHBPVzk2NzZfVmtlbllVdnVoRDhiSHc0Q0Fjc1BHQmhEUm1razcwZEJJZnRuU3p6MU50SnVEMDI2NVlwMEItQl9OSXdjMWRmaWw?oc=5",
-          "publishedAt": "2026-11-30T08:00:00.000Z"
         }
       ]
     }
