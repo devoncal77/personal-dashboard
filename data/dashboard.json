@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-18T16:15:35.741Z",
+  "generatedAt": "2026-12-19T15:28:32.656Z",
   "mode": "Scheduled refresh",
   "markets": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": "$725.54",
-      "change": "+8.73 (+1.22%)",
+      "price": "$727.39",
+      "change": "+10.59 (+1.48%)",
       "url": "https://finance.yahoo.com/quote/SPY"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": "$496.12",
-      "change": "+7.02 (+1.44%)",
+      "price": "$495.34",
+      "change": "+6.25 (+1.28%)",
       "url": "https://finance.yahoo.com/quote/DIA"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": "$673.53",
-      "change": "+6.14 (+0.92%)",
+      "price": "$677.90",
+      "change": "+10.51 (+1.57%)",
       "url": "https://finance.yahoo.com/quote/QQQ"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": "$336.31",
-      "change": "+7.58 (+2.31%)",
+      "price": "$337.76",
+      "change": "+9.03 (+2.75%)",
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": "$450.47",
-      "change": "+11.27 (+2.57%)",
+      "price": "$452.15",
+      "change": "+12.95 (+2.95%)",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": "$392.35",
-      "change": "+16.32 (+4.34%)",
+      "price": "$393.33",
+      "change": "+17.30 (+4.60%)",
       "url": "https://finance.yahoo.com/quote/TSLA"
     }
   ],
@@ -53,34 +53,34 @@
       "sourceUrl": "https://www.npr.org/sections/news/",
       "items": [
         {
-          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-          "publishedAt": "2026-12-18T15:53:15.000Z"
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "publishedAt": "2026-12-19T11:58:09.000Z"
         },
         {
-          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-          "publishedAt": "2026-12-18T15:52:14.000Z"
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "publishedAt": "2026-12-19T11:00:00.000Z"
         },
         {
-          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-          "publishedAt": "2026-12-18T15:26:52.000Z"
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "publishedAt": "2026-12-19T10:00:00.000Z"
         },
         {
-          "title": "Whistleblower warns FAA&apos;s &apos;hasty&apos; rollout of AI tool puts flying public at risk",
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-          "publishedAt": "2026-12-18T14:15:36.000Z"
+          "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "publishedAt": "2026-12-19T07:29:05.000Z"
         },
         {
-          "title": "&apos;Artificial,&apos; ChatGPT&apos;s origin story, is the year&apos;s funniest horror or scariest comedy",
+          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-          "publishedAt": "2026-12-18T14:01:47.000Z"
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "publishedAt": "2026-12-18T23:47:40.000Z"
         }
       ]
     },
@@ -91,28 +91,28 @@
       "sourceUrl": "https://news.google.com/search?q=U.S.%20Army%20military%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing - Amnesty International",
-          "source": "Amnesty International",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
-          "publishedAt": "2026-12-17T00:01:00.000Z"
+          "title": "MILITARY CONSTRUCTION WITHOUT THE RULEBOOK - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXlzM2QwYWNNbkowV1VQb1lTSjJEOUk0ZnVRdERqclR0dzdrQ05EcHZSNmxEYkxYS2tNUm1EMmZjanFBb1d6bUdyRTdTV3NfUXJmVVVyRTI4OV9IazdQakFZbEhxWVd6SWZmdW5kSzZGLURLU1JmbjVWa3RyRzVHMXExaGLSAYoBQVVfeXFMT2EtRGFGVDdZSGNZTExYcHJtWUp4RmVjNWMxSzhrX0JRSHBCdVE4WTRVNWViSlFPNkM0RlhsWEdXQWVQQm5sOW94a3RqeTF1RDBsYXZ0VTFHOWxtdVJzbXNEZXdKOWlRN2lxc09ZS205alVOX0FDbGVDM1IwdDVOYmZoNkktY3hSVnVB?oc=5",
+          "publishedAt": "2026-12-18T19:23:48.000Z"
         },
         {
-          "title": "Contracts for Dec. 17, 2026 - U.S. Department of War (.gov)",
+          "title": "Army Launches First Theater Resupply Autonomous Surface Vessel - U.S. Department of War (.gov)",
           "source": "U.S. Department of War (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1ZS0R5MDVWX2IzNlJzT0RMaklLbXcwSzYybUZQa3FTOHJkRC1hOWFCZkF2ZXg5YXhkMU5iS3QyZHdVT0piY0NOeUJRcS12SC1MVGJJczlQZ1o0MmZ5UUFLVFRHYjhudWNsZDh2X1Q3LTFXUXVWMGdxLVhBYUR4T0ZmZ0huMFFhME5PbjlqSQ?oc=5",
-          "publishedAt": "2026-12-17T22:33:13.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeEszY3BkaDZxUGtmQm85Vm1VN1doWEFnQ1pDejZodjg4NVUzTEdFZHl2TExHMEozUzR6ZGI0MVdsRDUtS2N2ZS0yTVE3N2lyTzlmT0xlcGJkRWF6cXpSMnVueVJVUGhHRHVzODQyaW5hS2xPcHFiSmVaUWM0QU5feWozZlBYek5XUU0xWHdIUkplZUc3ZFVRVUp6blo0OXV0WE5YQjF6cTlWR2JVd3RBU0pRWGhuWHRBZHljbWM2b21WMlE?oc=5",
+          "publishedAt": "2026-12-16T22:50:12.000Z"
         },
         {
-          "title": "African, US Army leaders meet at African Land Forces Colloquium to strengthen partnerships for shared security challenges - DVIDS",
+          "title": "Utah Guard, Morocco Partners Enhance Interoperability - National Guard.mil",
+          "source": "National Guard.mil",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUc2RFpaY3NkUlpLOC03WS1HZ0NlNzN3N3BjbGR3LXZOb00wNTNWbHUtN0hlQnZoVzFtV1M4dHM5RjRqQXJPWGRDcW11aEhWb0JHUXFDTElQUE5aZFBCTmVKdTJXQ05JOFRmckpxSy1zLXlvdkhuaDZYbm01RHpiOE5Jc0lTTllNNWR1LU9nN0VrMUZhM0tydGVLSUZ0SlJfWVlJRU0zVGp0V2ROYnotNkFzcmlhTWV0?oc=5",
+          "publishedAt": "2026-12-18T15:25:21.000Z"
+        },
+        {
+          "title": "U.S. Army Field Band Sound the Bells 2026 performances [Image 10 of 26] - DVIDS",
           "source": "DVIDS",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa09aOHBYRG4tVFQxaFktdGlBZUFxNS1maFlGdExkWENfVGZCNlRzTGEtSzFNWlR1SDZybGI2RkRrZ2ZITnVNdFRfRll1WTZ3cFlFaFRvM0pEazFxMXU2bldBN2pjRFVfTTFVcWJpVzVfYjAtLW9yRklmVGxTT1NvcTBJZklXYTdUb3pVUWVULUYtd0k0RVRocDBhN1RHUzVsWmU5ZXZEUXBwQWlTei1KUEtqZ2c3cG4zVnhNVzZHd0REdXBpVTlyUnFmYUp4YzJ5dng4TWlNaGszRUNKNTl6LQ?oc=5",
-          "publishedAt": "2026-12-17T10:45:00.000Z"
-        },
-        {
-          "title": "USB-C to be adopted by US Army as its de facto connecting standard — with new proposed USB-CM needing to work in the toughest environments - TechRadar",
-          "source": "TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQ3hxRkNKc2l4QllEd1d2VG5zMzRSdUN0TVE0dkJjZFVMUEdQb080LVZqcWIyZm0tSW10VGc5WWo3OXF4Qng4OUVPNjNBOUJJUGtOYk1LWml3Tk5PWURtWGsyYm9RT200T0c4YTNFVVdWeHJLZndSMW1sbmtqTFZHOXVXVmtMWllHT3Fkb3RUeWxfbzBlMTYzX0tFbkI5ejRxR3lFT2Zvb3JUUmt5cjNJaDdRV21sMDZxdzQ2Mm1pNzZVMzV4SjVwVDFVaWNWN2RxUXFUUmhYTUM4QU9HY1NpU0c3TDBYV2RacWNhNHlza0FfMXdYZlkzNmln?oc=5",
-          "publishedAt": "2026-12-18T02:15:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3JIYl9MTHFucnFweWNHaDIxOEpyX184R1ByQVFmOU8xdUJndVlFSFhLQlI5bzNaSnNLZmNnM09PSVZRSjRTYU82Zjhqc3RSZzNFX0hnWFZBWUM4R0dHZ0lQNFNpeVVPaFR1VmNjMkh1VWF4ek93MTlob1I1Q0ZlLWFyblhWakN0QjR5M1lCWWdhUQ?oc=5",
+          "publishedAt": "2026-12-18T14:27:00.000Z"
         },
         {
           "title": "US Army Veteran Sentenced to 70 Months in Prison for Selling Military Secrets to China - Military.com",
@@ -135,28 +135,28 @@
           "publishedAt": "2026-12-18T15:24:00.000Z"
         },
         {
-          "title": "Dual Use in Space Series – Duality in the Space Domain and the International Law Applicable to Targeting - Lieber Institute West Point",
-          "source": "Lieber Institute West Point",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFBtOTQyWmVFWURhd0d5bWZ1ZGdTSXRqQ1I1bkphRFNlZmxwRjNMaGREcVBuWDVBUHBSVmxfRlE3VW82aXA5NkF5MWg4RVhmNC1MbHZDTThIMGc0TnYxMW9jaHRIbW9UM3AzX2RfRnZEV1BGeUUtcjZvMmZ4eGFBWGZMSmVrdHIzWmlRN1IxU2RDaTg?oc=5",
-          "publishedAt": "2026-12-18T15:44:46.000Z"
+          "title": "Class of 2027 Cadets Selected for Marshall Scholarship - United States Military Academy West Point",
+          "source": "United States Military Academy West Point",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTS11VXpqZUUwdEx5QTVjdkg3WWQ1OUlXb2dBZ3NNSHQwaFhyOWNsMFR6WVVfN2d2NE9ZUU5qaUVRSXctWEtJeXNfZDVwSlptUm90eVRKZkVvZlJtMlg1MmNNVk9HWEU2eWY4dXg2a0xPc2luN3pMczdOZS15ZmJOREhpZGZOVDFwcEdKVFlScjR3UGl5MkxhQUk1VTVZdmdCYUE?oc=5",
+          "publishedAt": "2026-12-18T17:43:06.000Z"
         },
         {
-          "title": "Sioux City student receives Naval Academy, West Point nominations from Sen. Chuck Grassley - KTIV",
-          "source": "KTIV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFBfQTNTSXQtUU10WmphSHh6Mnl2SkFUME8wYmdYQk9uNTJNMUZITVhTMjk3bTJ6ZWJPeUExeUwwaS1fRnR3XzBWNGdzMjR2YnhwVkZ4OWh6QUtNLXNVWWFYUnFhWXlyM2NyR0FDVTMxRTdmM0NFd0FFTXc2ZzYyRG9rdXVSMmFiSHllU1pDWXEzZVQzYkh6VHlVR0pzVTZ0Z2VHSUY4ZHEzV3JsTFZPY0tscFJUREXSAcsBQVVfeXFMUG9mUjd2ZzFhMWFLbk9XeWNTb3ZKOW4tbEVTUlZuNHhmLW12VmJOakJ0M1Q5UWFWbkc0cHF1M2FEUnZQWC1hSkF4bzM2WXJoUVFwZWFiWmZBTl9RR0ttdEV0aG96M29TN0lBSkk0TTJlV1hJY0QtTFlnWXZUZl96MzBINi1SLWZfSWtPcWl6SmRVSVhTbUxuREpRRC05Tk80aG0tT1hCbVpWUzZUdTMyZmpCQXEwczlrcllrV1FYTjg1TFotWjFwZEVaUXc?oc=5",
-          "publishedAt": "2026-12-17T21:23:00.000Z"
+          "title": "Know about the academic program of the U.S. Military Academy at West Point - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDR4NExtbllscnpWLUlKaWFQckpDUnJNZkpseUdKZmliZ0F1R0ItU0puOFZReHB3MHY5YnRZaGppN2pRekQ2NkhUMmljZWc0Sy12RVFfZGl2U0FYeGIyLS1WWVFMRUlCYU1OOGhDbDFLcjl1dUJwakk4WXVtdFY3TFJlbFBtYnpDRTJN?oc=5",
+          "publishedAt": "2026-12-17T08:00:00.000Z"
+        },
+        {
+          "title": "AIAA CEO Takes to the Road: West Point, MIT, and Texas A&M - Aerospace America",
+          "source": "Aerospace America",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQnd2SlhFMFBwRm5ybV83ZGFKU3A5U3k0SlZpd2xuMWtMSzR4UXlaUFNLNWxKbzZoNEx0N09KQ2xFNVZEczZKSWpTbVMyRU5kSnlJLXhHdGVERV9GS3VqVGFIOVY4ZjVSNXplYXoteUNNa1Vpb1pNOU11TzZNTkpibUVHZXBSWEQyY0VReHQ1TFJxRElTaEtYNW8xMEVaZzJu?oc=5",
+          "publishedAt": "2026-12-18T17:38:40.000Z"
         },
         {
           "title": "West Point modernizes Thayer Hall while preserving historic exterior - Army.mil",
           "source": "Army.mil",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjluUml1TzVvZzlNRU9XbVBfQTV4bjVxcHJrOGNmMzdHVlhQVFRrUXdXcVR6N3N5WmZqamxoSi1oTEdyX1BQSzhiRHhJSVBDRm1JWkVTUDRxVFU1V21TNy1nX2U5SFZkdW5WN2xFU1Njd3cwTzFMblQyV0NrWlc5VmJ1MWVMbzhBSVNHS3l3VTZQdVdrQ0NWUTBud2dWbHZzMGhXZXc3Y9IBrAFBVV95cUxQN1N1ZUY0Rm1jbG9BVGFUQzlJcV96c2l4MTJrSzBvbDhWSUo5cHpPQU9mLXZ2dE9Ca1VMYkNDTmx1OFVHVi15RTdocHJ1S3hRRmtpNVNZd2R2TzJ5bWtobG5mQ0g2Q1RVZ19oOGE1VzFiTU15RXA1WDNkOVlISnFZMUtLN3d5U0FRQ1pMN2J2bjhvRzYtd09ySWJ3QlBwalhCV3BGQmh3QURFSGFL?oc=5",
           "publishedAt": "2026-12-04T08:00:00.000Z"
-        },
-        {
-          "title": "U.S. Military Academy at West Point Band Concert - C-SPAN",
-          "source": "C-SPAN",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbVNMY2hRcUFNbWdyZ2NKc2V4cEhUazY3Z2Zxak5HT3h6bTBUYk1Qc0dEM3ZFdjk5LXJuRnpEX1dfM3R1YlA4TFUyQ1VJZV9PbmNoNHo3eERWQl9nLXdhYlQ0SkpuaU91cVdnLVo3R1p3cFFCT3Nlc29FNXgyUWkteHRsLUoxY2hhZWVoWWpzWF9waktTQmg3V01LQ29jYjc2dTMxNFFYb3M?oc=5",
-          "publishedAt": "2026-12-05T08:00:00.000Z"
         }
       ]
     },
@@ -167,22 +167,22 @@
       "sourceUrl": "https://news.google.com/search?q=Army%20West%20Point%20Black%20Knights%20sports&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Army-Navy football draws second-largest TV audience since 1990 - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlYxSk1ITGxvTTlydTE3MnNUNmJDazF5NmlNU1lFSHpqTWNJU05iUXhfX3U4cmR6UzF2V2pTT01fNGNSV2EtSmtBVmE1VmZ1RHhNZmlObzBaTFpqTHNXRnp5UnFGY0hRN2dJaWphQVZuaGVlQ2RYQUhmMFBSWlFQX3k4RmhUREttY0NNMGRZSDc4djVPb3FERENGTkpkZw?oc=5",
-          "publishedAt": "2026-12-18T09:03:14.000Z"
-        },
-        {
           "title": "Army to play Virginia Tech in the Freedom Mortgage Military Bowl - United States Military Academy West Point",
           "source": "United States Military Academy West Point",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnpJcGl6NFpTTm1KYTJsYkdMdWJ3WDNvcWFNU21ZZGhUQmZaem1kUG1sRzhfWjRlSk1mTW4yX19hS0N2TWNKNmZGODFBN0l2TEtlblZCZ0lUUzBZQlR4Y3dEdzA3cm50cnRHdlVkanQ4cHZtUnpLRUpmTkY0VUxUTXdFTEl1Q0ozak1qZ2tnMzFmWmVMaVJiZFU1Y2FrUTRrTkhLeV8tN2VWOTdjdTJabmwtX2hLaERRYkdFTzIxMA?oc=5",
           "publishedAt": "2026-12-08T08:00:00.000Z"
         },
         {
+          "title": "Army long snapper Owen Walter named a coaches All-American - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXdqNzVScGhxaTQzSGp5MXU3VWdwY3hsQ05zM3U1M3Rfdm1TdTFoVVp5RVFTT3lDMWdabGFIM1k4V2hMdnJQNXpQV1FxRDZFZzViRmpWcTJOb19vS1cybFc2SWVOUmNObGJfQlhlT3gtdEE1ZkR0WVVnSFVuUi11TVJUUWZfTkRjcUZtUlRRWnNzQ2wtcmhBd1BWTQ?oc=5",
+          "publishedAt": "2026-12-17T19:48:52.000Z"
+        },
+        {
           "title": "Army-Navy up, Heisman down, but viewership nears high for both - Sports Media Watch",
           "source": "Sports Media Watch",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzdtUk1TZzhxMmJJc2l5VFgtcXVpZmM5cG1Ccm9qU2VQNE1hZTU5bFdhSTR4aF9WOElRclc2aDBidlhGUjA4d2cyS0xkbWswMVNGMUtsTDNlMngzYTFjMkk1VkNlTVpadzluamN0WFdFWmhQX210YjdmVFRrMmlfekZQU2N1RFRSem5uR2lhcEpoLU1HYTJLMjVaaTJ4U0F1dURYQmJmbXU?oc=5",
-          "publishedAt": "2026-12-16T09:32:04.000Z"
+          "publishedAt": "2026-12-16T04:31:52.000Z"
         },
         {
           "title": "CBS Sports delivers second-most-watched Army-Navy game since 1990 - Awful Announcing",
@@ -205,34 +205,34 @@
       "sourceUrl": "https://news.google.com/search?q=Pittsburgh%20Steelers&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Steelers make roster moves - Steelers.com",
+          "title": "Steelers sign kicker to practice squad - Steelers.com",
           "source": "Steelers.com",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMbklzS2UzOWVJUEdPaDRHdzY5ZWNGWUhwMDFucHJ0R0RmWmNwTEcwRGZrRHZfREJzUFVBUUQ4WmtSMllSZnpucW1qYlptNGZUNnhmNmQ5Q2E5NThqTDZWX1daOEpHU0tXUWVTV3VBbw?oc=5",
-          "publishedAt": "2026-12-17T17:36:02.000Z"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aaVJLbjZBM3pwT18xZHhLM3Z1VnA2MDYxSEpCa3M1WGphN1pSdXBaaFQ1RTR2bXBUX0t4cV8zTElLdVFIWkZoZk9NTHFXbFBuLUZJZ0lMZVR5anB5VVZGeXdWZ1o4dkZJQ2FCaHp0aHJubnkyc1ZR?oc=5",
+          "publishedAt": "2026-12-18T20:49:39.000Z"
         },
         {
-          "title": "Steelers sign former Browns running back - Behind the Steel Curtain",
-          "source": "Behind the Steel Curtain",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUdYR3prQnNESkszZkI1enM2NF9WdlJDUFU2bGU5RHRuWjIxWjJ1SUZwMEpnQnAzRlBtcEdfYlBwX2VXMTlJRW9LbTBIYWJMbmc2MUtkeFdpdVlSTC10bFZxa1otYUhGcDFSUWNtd1dRSzU3VXdMQjV0dzJhczdqSFFGT1BXcEN5T0ZRcXlKdENGbVV5SHNnOXpEOTkweUwwNTZHb1dESl9ya3JjTmZJ?oc=5",
-          "publishedAt": "2026-12-17T17:54:25.000Z"
-        },
-        {
-          "title": "Pittsburgh Steelers sign former Cleveland Browns running back - PennLive.com",
-          "source": "PennLive.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVVsQ1dUcUNZSW42YzJZR3RqRlVmSEFuSkpwTXhJSHZ3N1V3U08tOFVpY0pvWVlIRXAyMHNsOERQWjRHeGNTWXhsd0h5TzdsQ2Jhamlyb3VLU181YUtuSWoyWFNFZEpoalpxNW92ZG56Zk9YV3BCd1pxb0Z6SENjRWo0NGEwZTNudTJNbEliMGtzS21Ib3VDRGdueUU4UWFlSDB6Rk5TZ09md1NB?oc=5",
-          "publishedAt": "2026-12-17T18:43:00.000Z"
-        },
-        {
-          "title": "NFL Insider Reveals Scenario Steelers Could Make QB Change - Steelers Now",
+          "title": "Insider Predicts Steelers Part Ways With Veteran WR - Steelers Now",
           "source": "Steelers Now",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZUpWekpBYnpmSS1ncnp3YnR1eE5rRWdxbHBHdmdKdm96clN2bUtqWjJPOWhLUTE3OU1iSWE3dlVoem1fV1NVcW9wbENZZkR0aW5OMTRZaE1pQ21OdU43X25oZHdwRkhpNVRneEhDV0dvbWhOZDdhUWE0aXBkdW5JTnE2MnpWOHhhT25F?oc=5",
-          "publishedAt": "2026-12-17T23:42:11.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWhIYWJpRDdkZG94d1V4anNsdFdDOENrS2RoTm9YcjN6MFJPN3Y1b3o2RHBQVWIwdEhQd0M0WTBYWTlOU2FlNllnTEw1UUxOXzBfekdvNDFLdGVCZHlwaldaa1NQNklwSWxNS2Z4eUhGN1Q3UmczZ0FqZ003THZVNUFB?oc=5",
+          "publishedAt": "2026-12-18T22:52:12.000Z"
         },
         {
           "title": "If playoff push falters, Steelers need to test young QBs - ESPN",
           "source": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzFoUWQwdG9oOWNhSkluRGxFbmpTX0poMzVELUJWeElfa19reVIxUVdwcm5aOWtHS1dyclJNWFA0YkpxcWRrSExkYUFfamQ0b2lVNk55bjlsbU5iOExKUFk4bnZ1dVp6VjNMLWhXNjdKVGpES2Y5RzFIMXBURVBod0tXcFZkal9ySVd4SmxzVmZURmtXdjc5TlJpd1JpZmJGVmc?oc=5",
           "publishedAt": "2026-12-18T11:00:00.000Z"
+        },
+        {
+          "title": "Pittsburgh Steelers rule out three players for Ravens game, including ex-Ohio State star - PennLive.com",
+          "source": "PennLive.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWk8wNVNXLVdBSWxNeUhERVJSWVpXdWdiOGlQelZMZ19YLWowUk54WU01UWpGNl8xYXFhbDhUWXotOTk3VkhCZ25ld05ZQTRJeDRZajF0X0hYZXp6cFo0XzNwWVJodmVQZS15bEdVX21WbkYzVzRBWHBFNkZ2TUZUYzNaNER3VEd6Q2k4cGFxSUpXTmlURW1fcDZ5UnFGckJDOWFzNXY4cjlfUXRzZXFOM3F5MkFSb0stRkU4VURtbFVydEgyVHV4NGJNbnRfUTg?oc=5",
+          "publishedAt": "2026-12-18T20:31:00.000Z"
+        },
+        {
+          "title": "Five Things to Know About the Pittsburgh Steelers - Baltimore Ravens",
+          "source": "Baltimore Ravens",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQzhBOUJ4VUxhYVRYOEhQSktWdkdNeGZZQUJvcTRocE5EOG1mZ3Rxa25sLWJodnE1aENjNnFCRTJjZWNTMG1LdmpJekhka3ZlUUNKRWl2S25GdERHY3UwdWplLS1vd2NqSHVLRkgxdUFNY2xHR0ZabjhSc0hKVWZOb21sXzQ2aFJhSkd6TGZGTVlXN0t3MWJicjkwSDg1M3ZON2o2Z1hoT2tTRy1P?oc=5",
+          "publishedAt": "2026-12-18T16:27:06.000Z"
         }
       ]
     },
@@ -243,28 +243,28 @@
       "sourceUrl": "https://news.google.com/search?q=country%20music%20news%20new%20releases&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Hunter Root releases 'Racin' to the Grave' and country music fans are calling it 'absolutely fire' | OutKick - Fox News",
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlLZ1VNaWhkeUpZakdveWhySWctQV9NYnZ2N0ZtN2dlNlltbUZfdEtnU000c3YydWJpTHp5NkhaNkdNSEloUmtuSzd0bnRIOU9mazZmX3p3TUtZTEFCN0tFMVVtMlE3R0lCWXZmd1RoNWxjWXp2bFpCVjhiNGhuWWVOTjc3cU02S2ZXUUtLZ3lXZjRPMFl5ajAtN0dHaUNWLTFFc2NaakUtV1JBSUZoeWV6cVg2QQ?oc=5",
+          "publishedAt": "2026-12-18T15:24:56.000Z"
+        },
+        {
+          "title": "The Biggest Country Music News Stories of 2026 - - Saving Country Music",
+          "source": "- Saving Country Music",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXZaWUlSaDg1bGpFNU1salNDdjNmNmhNZWs3Q2VEQklzRGM0bEs2ZEt5NnZfMmZwWG5jVUx6NllXaWppS0V3SnNmMTluRmk5S0VGX08wSDdoaHluYVhCaGxhY2lIOFo4d1Y3dzZhSWFxVnlsTFk0SW1ycWpjT3FmbklzbHg?oc=5",
+          "publishedAt": "2026-12-18T19:37:31.000Z"
+        },
+        {
           "title": "10 Best Country Songs of 2026: Staff Picks - Billboard",
           "source": "Billboard",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdC1GdG1VdjNoVmRQNW9Kclp5M1JsUWx6YXQ4UmkybUduMDFCQUlrZEgzYk1TeDdyVlRTSXE2N1Nyc3lOUjYwZkxLamtIem1FMWRrUUtWbWR6UnZ2SjVkWEctd09GY1U?oc=5",
           "publishedAt": "2026-12-16T19:28:29.000Z"
         },
         {
-          "title": "Hunter Root releases 'Racin' to the Grave' and country music fans are calling it 'absolutely fire' - Fox News",
-          "source": "Fox News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlLZ1VNaWhkeUpZakdveWhySWctQV9NYnZ2N0ZtN2dlNlltbUZfdEtnU000c3YydWJpTHp5NkhaNkdNSEloUmtuSzd0bnRIOU9mazZmX3p3TUtZTEFCN0tFMVVtMlE3R0lCWXZmd1RoNWxjWXp2bFpCVjhiNGhuWWVOTjc3cU02S2ZXUUtLZ3lXZjRPMFl5ajAtN0dHaUNWLTFFc2NaakUtV1JBSUZoeWV6cVg2QQ?oc=5",
-          "publishedAt": "2026-12-18T15:24:56.000Z"
-        },
-        {
           "title": "Morgan Wallen Makes Rare Social Media Appearance To Share Exciting News About New Music - Country Now",
           "source": "Country Now",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkU5YVg5N2VQVUt0dWFLNzktSjVWaHM2a18zcklnZ21MVC1kVlFodE8tdi0zeDNRdWM2UzFiNDJZNEpWTHdXYm1NTEtOejQ5VlhxY3E3VGJGZTl1NXpjUHdpTWZaTVMwSTFabk1IdUhabmtRV0EtdGtzV1JHTVVLUDBJTXZuWUw3bS1JbE56YjJxTDNMTUNBZGdIMVNMMGpLQkxVM05uUTNoekI4VVFrag?oc=5",
           "publishedAt": "2026-12-16T17:00:55.000Z"
-        },
-        {
-          "title": "68-Year-Old Country Legend's Final Concert Hits Another Major Milestone After NBC Special - Parade Magazine",
-          "source": "Parade Magazine",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzBDTERnV0pCVTA3eXZ1c2FoWExrYy1sVTA1eHJYX3JQc015UmowYTI1SlhaOXVJMjJYN1U2VTZnaC1UT2pCcFQ2SGNGekV0SHBfeGo5YWRubzlwdjFNN29DbXFIZzBMMFlrUDF5UVhLUHlObXZnZ2YxQzVUVVZTSW1McEFPZUNOMXZIV0JObVZBMkdVT0EyRzl2MG1EVmFyT1pKOEtBdEItd2tTM3UxUzd3?oc=5",
-          "publishedAt": "2026-12-17T03:36:00.000Z"
         },
         {
           "title": "The Clever Lyrical Twist Behind the Ella Langley Hit Billboard Named the Best Country Song of 2026 - American Songwriter",
