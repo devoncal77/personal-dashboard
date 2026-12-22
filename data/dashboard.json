@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-21T19:49:42.437Z",
+  "generatedAt": "2026-12-22T17:33:58.256Z",
   "mode": "Scheduled refresh",
   "markets": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": "$730.41",
-      "change": "+3.02 (+0.42%)",
+      "price": "$725.14",
+      "change": "-6.34 (-0.87%)",
       "url": "https://finance.yahoo.com/quote/SPY"
     },
     {
       "symbol": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": "$496.92",
-      "change": "+1.58 (+0.32%)",
+      "price": "$495.34",
+      "change": "-2.04 (-0.41%)",
       "url": "https://finance.yahoo.com/quote/DIA"
     },
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": "$675.89",
-      "change": "-0.83 (-0.12%)",
+      "price": "$664.16",
+      "change": "-13.84 (-2.04%)",
       "url": "https://finance.yahoo.com/quote/QQQ"
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": "$341.21",
-      "change": "+3.45 (+1.02%)",
+      "price": "$341.01",
+      "change": "-1.00 (-0.29%)",
       "url": "https://finance.yahoo.com/quote/AAPL"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": "$458.42",
-      "change": "+6.27 (+1.39%)",
+      "price": "$456.26",
+      "change": "-2.50 (-0.54%)",
       "url": "https://finance.yahoo.com/quote/MSFT"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": "$394.16",
-      "change": "+0.82 (+0.21%)",
+      "price": "$389.13",
+      "change": "-2.41 (-0.62%)",
       "url": "https://finance.yahoo.com/quote/TSLA"
     }
   ],
@@ -53,34 +53,34 @@
       "sourceUrl": "https://www.npr.org/sections/news/",
       "items": [
         {
-          "title": "U.S. Soccer names Roberto Martínez as head coach of the men&apos;s national team",
+          "title": "OpenAI agents wrote poetry and organized a &apos;wedding&apos;",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-          "publishedAt": "2026-12-21T14:02:39.000Z"
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+          "publishedAt": "2026-12-22T16:12:09.000Z"
         },
         {
-          "title": "GOP-led Congress tackles its last priorities. And, Israel&apos;s protests turn violent",
+          "title": "Red Cross says there is &apos;no mechanism&apos; to sell its D.C. HQ to Trump&apos;s foundation",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-          "publishedAt": "2026-12-21T12:10:21.000Z"
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "publishedAt": "2026-12-22T15:48:40.000Z"
         },
         {
-          "title": "Trump calls Taiwan chips &apos;made in China,&apos; raising U.S. policy questions",
+          "title": "As famine looms, the people of the world&apos;s youngest nation are losing hope",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-          "publishedAt": "2026-12-21T12:00:25.000Z"
+          "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "publishedAt": "2026-12-22T14:43:21.000Z"
         },
         {
-          "title": "A new generation of conservatives face an uncertain future after Trump",
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-          "publishedAt": "2026-12-21T10:00:00.000Z"
+          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "publishedAt": "2026-12-22T13:30:00.000Z"
         },
         {
-          "title": "Doomsday prepping is having a mainstream moment. Here&apos;s why",
+          "title": "China warns of countermeasures if U.S. enacts Congress&apos; AI export controls",
           "source": "Top News",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-          "publishedAt": "2026-12-21T10:00:00.000Z"
+          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "publishedAt": "2026-12-22T13:19:50.000Z"
         }
       ]
     },
@@ -97,28 +97,28 @@
           "publishedAt": "2026-12-21T01:37:00.000Z"
         },
         {
-          "title": "South Korea Says US Troop Withdrawal Never Raised in Defense Talks - The Defense Post",
-          "source": "The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjROcUNIOER3R0dDb2RMVVZrZWM4SUItSVNFVzctTmZ0VU1RYTBkOHdIeWVpME01bXdmVjZGUmwzcGFOSEJ4Vi1VWWdoQVQ5WTdXYlRkbWN1Q3RjaFJHdWxBOWlXTkVkR0stcC11YmdZSFV0SmhxUHVWTEtMMTZzOGRqc251NDZsVEtzTw?oc=5",
-          "publishedAt": "2026-12-21T10:56:14.000Z"
+          "title": "Army Unveils New High-Cut Helmet to Lighten Soldiers' Loads and Protect Against Combat and Training Blasts - Military.com",
+          "source": "Military.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkZWVkxFeWhLSFRLYWQwTEc2Q3pfM2FJMUpZdExUbGZzSlVhY19XWDhEYjVaZXlCd1ZaLTdiY09pUU0yODBKRVAyOVZQR1JHdUg2aDhudEFKWndiTWZYam43X19GcTQ2Ul90bmN1TkJWc2lDUDAxSmRmcGprejVwVjZGRndXNUoxQ01mWDI4dDAwNVpuS0pMUy05V1VLaWlyWXF3dHlobkVlUQ?oc=5",
+          "publishedAt": "2026-12-21T19:21:17.000Z"
         },
         {
           "title": "Hegseth says 20% of senior military officers will be cut, unveils new AI command - ABC News - Breaking News, Latest News and Videos",
           "source": "ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlNrQlUyaWI0UDF3RVlxSTFhU0lQNkR4RU42cXJmeUJDaTU2MFd3UDJkT2NGQkhYT3NDbmtIZ2tQYVphUDRxTUlCcWt2U3g5LTA4blVjMTY2S1VKd285Y1NvWmtlVUNmWTdvamlTVkVrMDR6MUNiUVVTYXNma0RFVnJTR0t0SGkzSVB5R0ZZYW5pcVBZZG1KbVhtNWhwdF9qZXhFSlNPZXXSAa4BQVVfeXFMTWFyMGlFNWhyTTh2UWw5WklaaXFfdXB3bmF0ZDhwMkVhSE1RWngzQ3Jac3pGSVBDSGo5TnpjRlpWZ3hJMHd5WE9WSTZyRXYwNDMwdl9CRG1hNnZGS3NIYkQ5c2JaSEFoTU1yM0xtYUlsQWZ0X2dKU3lYU2JlTTRWdmNUUHFLZ0gzczJScno1X3d1NFZ4V0ZXMHFpZDAtc1h5bkhfaHpZanV2RWpYUUJB?oc=5",
-          "publishedAt": "2026-12-19T22:39:56.000Z"
-        },
-        {
-          "title": "Special Forces Master Sergeant Convicted Over $400,000 Polymarket Bets on Maduro Raid, Cleared of 4 Counts - Military.com",
-          "source": "Military.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLTdCanNaM19sUmZ5UklXVmV3aF9vc09VdkNMWUhrMi1pVEIwcHYxYVMyTDVXc2ZLX3NSRFAwcU5ZbVZDSzA1RUtSbE01T0FsSTRSckZxNmtYemw4bDFEQWZrUXk0SUE5SzlMd1NxVE5QTmFfWFhHWEJHYTFkcEN5Z0VBck1icEE0UlpCbDlrb0M1NUI0cUxRV0lEMXc0VUVTWHY0VS00Zld3Q0lxcjNWY1M1TXBkUkc2aDUtM1hieVZCMTht?oc=5",
-          "publishedAt": "2026-12-20T19:19:32.000Z"
+          "publishedAt": "2026-12-21T17:02:59.000Z"
         },
         {
           "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress - Military Times",
           "source": "Military Times",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTGVLWjM4VTdTN1hTMWwyRWwweUtueFFINXhNdFdCLVFfbV9waUtFNDc1NExiclc5TElaSkwwWlVsWl9OU2Vmb2U3VzA0TS0xcjQ4ZklfWnFWTXJBcUhfQnI0WF9jaUVUSkl3OWpGSURVaEFha2JhV0IwbzZVUWpPVTlXWnRqWTVQamVpM0ttSFRCSDdRYjlDSkc4alpDaUcycW8tY09SVjdXOTNUM3BqaTJfOGQ0a0NmZ1NMMUZOdjJ0b2I5dUV6UVF3Nmh3Zjk0NXdNNnZmSDAySElXel9CMnV3?oc=5",
           "publishedAt": "2026-12-09T08:00:00.000Z"
+        },
+        {
+          "title": "News - US Army Europe and Africa outlines efforts to operationalize deterrence at LANDEURO 2026 - U.S. Army Europe and Africa (.mil)",
+          "source": "U.S. Army Europe and Africa (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSnNGV0NpOE9IdUp0aFhWalYzM1BGUGtDUWw5R09Xd1lGMEZ3RnFGaDM5emhBb3BlSUo2VjlheTQwVVM4QjlHd2Z4REZseU5BUndPbzNsaV8wRFlLVWRmNzd4Ni00N1ZGeUNwMDRpazBDZE9LZElBdDBXczZRSlEweElOYWY2M2hrRW10dy1Tb2ZGYjFLVG5hTml5NTVYbVdpZjExMFhpQk5oYkdydVdTb3p1OWxPU1pldjNPRDA0b2dkaEo5ZkltczhIQmpDMmZaZHJCcXRjRjZoMWROb3lxX0RxeHpOVTBGOUE?oc=5",
+          "publishedAt": "2026-12-07T13:03:13.000Z"
         }
       ]
     },
@@ -135,28 +135,28 @@
           "publishedAt": "2026-12-21T11:00:00.000Z"
         },
         {
-          "title": "Pete Hegseth’s Culture Wars Wrecked Supreme Court Justice’s Speech - The New Republic",
-          "source": "The New Republic",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdzBRMm9RRVAzb3pvYnRKY054SjJVUlVRLTZWbG1peVp6d0dUN3NNWDlMZzg1dnNhb1JCSU9teHoxeklmQl95c2hVSDRyUThLNlBXTTluUUd3bm1jLVpRSUstU3JXeklhNGRGSS1fUG1TazFMaVdRU3BpdVNsaUdkVGlJc1VPX0Z4SjJ4ZEJHb3JjamM?oc=5",
-          "publishedAt": "2026-12-21T18:10:09.000Z"
+          "title": "West Point Snubbed Elena Kagan, Tom Hanks Under Hegseth’s Warrior Ethos - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTRORFotM0daY0h1TEU5dzJXUGVpOUI2MlhDeExXOTYyMDJMZmdIRjV2REpNNlJKak0xV2VacHJXU1gtTzRKM3pOY2ZxdTBNcE5vd2owajhOaE9laDh3SzlHdmo1Z01hT2RoOEdOOEkxamRUeUFldXdVUTNLZ1pCWXZZbXlsS05yS0o2QlY3cjFCd1dlN1lMcU9pSkFoc211Q0ozRy1B?oc=5",
+          "publishedAt": "2026-12-22T00:29:00.000Z"
         },
         {
-          "title": "Class of 2027 Cadets Selected for Marshall Scholarship - United States Military Academy West Point",
-          "source": "United States Military Academy West Point",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTS11VXpqZUUwdEx5QTVjdkg3WWQ1OUlXb2dBZ3NNSHQwaFhyOWNsMFR6WVVfN2d2NE9ZUU5qaUVRSXctWEtJeXNfZDVwSlptUm90eVRKZkVvZlJtMlg1MmNNVk9HWEU2eWY4dXg2a0xPc2luN3pMczdOZS15ZmJOREhpZGZOVDFwcEdKVFlScjR3UGl5MkxhQUk1VTVZdmdCYUE?oc=5",
-          "publishedAt": "2026-12-18T17:43:06.000Z"
+          "title": "West Point Canceled SCOTUS Justice Elena Kagan's Lecture to Cadets After Hegseth Memo - Military.com",
+          "source": "Military.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmNRemtvTkZMMHpHWkNsVGVDUDNlbG9mNEYyTEVDR3ZtYVNXTkZyemloMDA4UkdkZVEyejRmRmtodER6dE9KdkI2WHN2YTlocVlJTjNHMDNiV0NKOEI2OWY5YlQ0cm9ON0FvYXM1Nmx1MnFBQXZSdm1WeF90ejhIaHpfVFdFR2R5UlBGZGxOXzRLTWtQSUdQTzhlYVJPbV9EanZ2dTFSLTk3MFJHS1NZSnpUWlpvYXNqcVE0?oc=5",
+          "publishedAt": "2026-12-22T15:30:37.000Z"
         },
         {
-          "title": "Supreme Court justice disinvited from West Point as Trump reshapes military - Alternet",
-          "source": "Alternet",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JU1ROMlBmcU9BUjM4eno5UXBxSzMxWmdRbngwcklyNkFwc1M2UnZNejZFQ2swRXp6WEZxLWlOYnVmdnB3Z1RaVGliWXp1TXo3aFN0T205TUFzbFNS?oc=5",
-          "publishedAt": "2026-12-21T16:40:00.000Z"
+          "title": "On Christmas Eve 1826, Cadets Smuggled Whiskey Into West Point for Eggnog. 20 of Them Were Court-Martialed - Grazia",
+          "source": "Grazia",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd05zZmo5ancwSkViR05NazBNOGhiLTY4YVZpZjJ4dVVQQ21Rc3hIcTNhVmNNSWVSNF9RT29zVFVPWXJzZHdKdEJIS004dmo1dU9SNS1mWU9RUUI1MHhQeUlwMzlFa0s0dC1fdUFPVEJFbEdyN2twVjZGNUtfUkhzV0t0SVVJQmE4cy1ZRVgtVUJPY08tZTFmRXhaRC1QX1NEX2ZKUGZCWFR3SUVuaVBlZzN2anhGcEtwTGFnTzlMWktLQklVQjlYb3BReGNCc3hZbTRPLWsyby1SQ1ZINm1jNnlzWVQ?oc=5",
+          "publishedAt": "2026-12-22T12:03:18.000Z"
         },
         {
-          "title": "Know about the academic program of the U.S. Military Academy at West Point - Britannica",
-          "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDR4NExtbllscnpWLUlKaWFQckpDUnJNZkpseUdKZmliZ0F1R0ItU0puOFZReHB3MHY5YnRZaGppN2pRekQ2NkhUMmljZWc0Sy12RVFfZGl2U0FYeGIyLS1WWVFMRUlCYU1OOGhDbDFLcjl1dUJwakk4WXVtdFY3TFJlbFBtYnpDRTJN?oc=5",
-          "publishedAt": "2026-12-17T08:00:00.000Z"
+          "title": "Supreme Court Justice Snubbed in Hegseth’s Military Overhaul - Yahoo",
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTdROF8zQlBIVkVYd0RIOFM4Uk1kam10aUFOcndHWncwLVN1cTVkam9NQ0JwTHAwTnNqaDRXSmJXMHhDVjJLdTAxLTFka2Q2X093azEteDRPVlR1bXBselN4SFEzM0FTb285NlRjNVJKaFZMczh2dGN2QUNVakFfU1RfaGxuR0JJbm1Cb011ajhiX2s0WmFlWW8xY3MxUQ?oc=5",
+          "publishedAt": "2026-12-21T18:42:08.000Z"
         }
       ]
     },
@@ -179,21 +179,21 @@
           "publishedAt": "2026-12-18T09:03:14.000Z"
         },
         {
-          "title": "Army-Navy up, Heisman down, but viewership nears high for both - Sports Media Watch",
-          "source": "Sports Media Watch",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzdtUk1TZzhxMmJJc2l5VFgtcXVpZmM5cG1Ccm9qU2VQNE1hZTU5bFdhSTR4aF9WOElRclc2aDBidlhGUjA4d2cyS0xkbWswMVNGMUtsTDNlMngzYTFjMkk1VkNlTVpadzluamN0WFdFWmhQX210YjdmVFRrMmlfekZQU2N1RFRSem5uR2lhcEpoLU1HYTJLMjVaaTJ4U0F1dURYQmJmbXU?oc=5",
-          "publishedAt": "2026-12-16T04:31:52.000Z"
-        },
-        {
           "title": "CBS Sports delivers second-most-watched Army-Navy game since 1990 - Awful Announcing",
           "source": "Awful Announcing",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFJ3a211ZlByQU5mNlN3MEZPa1BlU2tsWndzRWZaTHlyQU5EdzFwVElQTWx1UXJxbGhwVFlwVEtvZ0VrTzhRdjF4NGdFdUpNdzV0RW16WjVfRHFZcjhSMXlCbEFEcU5QZFpOdW1aQjg3VmZzQ1ZiTWlfQWlrV1d4V2IyZHBCYXdPS2ZmX3RqUlYwajI0QXpTWFloYzVGWldiZWoxQ2E4aThMU1QtNjhrUVdpMk9UZw?oc=5",
           "publishedAt": "2026-12-16T15:08:51.000Z"
         },
         {
-          "title": "Navy Midshipmen vs. Army West Point Black Knights Live Score and Stats - December 12, 2026 Gametracker - CBS Sports",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOU1VOUswcXQ5SHpBdUlmM3VqWk5WZmVBVU5CUFg3TnFhNVJQelRyX2RkMjBadHpBNTItemdvNlI4YTAwaUJHa2JkTGhScm96SlRMX2Q5YWp6dm5nd3U5UDV3RzhINDdVcVEtSi1USDJ5bWhlcDFubHE2NVMwckVBS2lUMVByNllvOGxORU13?oc=5",
+          "title": "Army-Navy up, Heisman down, but viewership nears high for both - Sports Media Watch",
+          "source": "Sports Media Watch",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzdtUk1TZzhxMmJJc2l5VFgtcXVpZmM5cG1Ccm9qU2VQNE1hZTU5bFdhSTR4aF9WOElRclc2aDBidlhGUjA4d2cyS0xkbWswMVNGMUtsTDNlMngzYTFjMkk1VkNlTVpadzluamN0WFdFWmhQX210YjdmVFRrMmlfekZQU2N1RFRSem5uR2lhcEpoLU1HYTJLMjVaaTJ4U0F1dURYQmJmbXU?oc=5",
+          "publishedAt": "2026-12-16T04:31:52.000Z"
+        },
+        {
+          "title": "Army Beats Navy in 27-24 ‘Slugfest’ - Sports Page Magazine",
+          "source": "Sports Page Magazine",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHhHZUZOMFZ6VFl3cmlybWV2SnJPcHMwTUQ3cU40c1dNUGhqX2hhVzBMM0ttQnpZTmg0bFZScnJ1ZndTZDZyRGF5Ym9EV3ZwR1dZUVRjdGpfdkZ2dzVZN0gyR1hFS3U5SzVwblVLUm05by1nOEVvcVJlQ2JHVWRiSG5BczZ6NFV6Q1dSQWhSdkJTLWRuaXc?oc=5",
           "publishedAt": "2026-12-12T08:00:00.000Z"
         }
       ]
@@ -205,34 +205,34 @@
       "sourceUrl": "https://news.google.com/search?q=Pittsburgh%20Steelers&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Mike McCarthy officially loses Pittsburgh Steelers locker room after Ravens OT debacle - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3hiZnF2b3V4aE9SQktyTk1PRi04dEpwZE1xdEdKU3ZKZE1FMnBlMTJnZFZDNndIYXZqLTY3RTRKNFgxRmk2aHJGcUc3MUFCRnRqcC1LZWdXdUstSjVNZnF2YUFSaDN6SVdmZjdKdkVsN01wMmdWcVdGWmF3SWlzbWxiMnRQdHlhclktbWIxdjlRdVU4dUk4T3BB?oc=5",
-          "publishedAt": "2026-12-21T01:42:00.000Z"
+          "title": "The Morning After: The Steelers need to fire Mike McCarthy, promote Patrick Graham - Behind the Steel Curtain",
+          "source": "Behind the Steel Curtain",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0RrbWlQaDV5cnlocnh5R0MwOG0xV3lvc1BBM092YnFWNHJnMTAtQm5ETGZyc1FsYkw5azJMcDd5LUZTNDQ1Wm80ajZSVGtqN2w1Ql96ZUhrcEtaMlNwTHdfRGhWRnpvM291bEl2TGtfaU5Qd2pmOFJHbU9GZDljWjk4OTRWaFVOSmJ6WVBSd0Fzd2RQS2NBcS1jVngteEEyUXJCYlYxWlJXRWhia01SZWlNLUVMblNzYlpuQ3dmNWx3ZzM3MjUzdlM5eFhuckNxOGc?oc=5",
+          "publishedAt": "2026-12-21T16:30:00.000Z"
         },
         {
-          "title": "'Game planning, culture' to blame? Post-Aaron Rodgers, Steelers limp toward postseason with no direction, no juice and no hope - Yahoo Sports",
+          "title": "Mike Tomlin: Steelers lacked 'organization;' OT meltdown vs. Ravens was 'tough to understand' - Yahoo Sports",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb1BVb1VGdnkwdnVjeEViVE5leGVFSDExM3M1Qm9kTzY4WXZ1S1E5Q3hJYlpnSU15SjV6WFBEOHJCZnY0aXZ5R1NNRjB2NUVQb0dTMmZfdnlJZTZSaDdxbjFuWWxHOGstUFhXTXBNWmUtTWZzbjBnNTYtbG95X0JiTDlHMjIzZ3JkYlJrRXlrSEtReVFlTUFPTzc5MGhZeXpnVEh1R2M5UGFjQ3JnbUl6OEZLY0lBc2Q3R1I2YTlFUzZDdGREOHk0a2R5Y3RXOUdwVmJsck1IalRSU3RKYlRDeUJIZnBuaWhLQWE3aGJfRlZlY3NySDZzRm9yM2JicWxXTUE?oc=5",
-          "publishedAt": "2026-12-20T22:58:59.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdGtzOS1UT0xQRnZGdFBOZlQ3MW9seXZqUjZUanBUc21HckdkTy1IZVlNSEg2NWJ5cGpSYXFJN0RqV3NUcFdvbUs3M0ZXUjlRVi1TbkNSN3NveEZuVUtTT2VTN09SZER0aXRBMFo4Y0NBTnNZZi1ibWdVSkdwYnpDQ3NLa3hCeWVTV0NqYy1YT2VtQmRrNEozWF90NWdzTzhTUS01eEFiTlJvSjRWYk96UmZfbUpVRUliTUpaMnB0Z25sZUFwaXRGVEI5Skl1b0xvUFc2RGF3cVB0ckdQcHp4a2h1UVZDc1k?oc=5",
+          "publishedAt": "2026-12-21T03:47:00.000Z"
         },
         {
-          "title": "Steelers play Ravens to 13-13 tie - Steelers.com",
+          "title": "Baltimore Ravens vs. Pittsburgh Steelers highlights | Week 15 - NFL.com",
+          "source": "NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tbm1YcXpoMVNLZEZhM09JRHhWZjdTS2RvSldWMjJiSkRqVUNIZ2ljdk5xUldfRE80bHZ6a0tuTXVDbXU1NEVEdWpPNllfQS1VaTZzSktHLWJtNmsyN2tGeGJLV2pnR2dzMWNnaWFHeGkwUQ?oc=5",
+          "publishedAt": "2026-12-20T22:06:26.000Z"
+        },
+        {
+          "title": "Labriola on Sunday's game vs. the Ravens - Steelers.com",
           "source": "Steelers.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83NXdVb3huWHFFeFV5NXZQaXhUVkNmVFdqcUR4SUlNOG50TFB3b1J2cGV2bjl4UHdfNmdxU1Z1a1BjZ1NWaUZSWmMwWnZWLUtMQzBlNVJXNG14Rnl6Mk51cF80NjIwV210MHFIb2NzaWU?oc=5",
-          "publishedAt": "2026-12-21T01:03:35.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42blJkcTFpcUdLeVY3WDRDY1ZheHpWbUhtRVc0ZTVNMUYyTExfVmQyU2xGMXVndDdrMWIwbzR4eWo4N1J5OWg3SXR5WmxMdzJoVmVYT1VHeVBXZFJxdWpydlA5NW1HNVQ4X2VDTVRJUmZVVzBRX1o0U2dR?oc=5",
+          "publishedAt": "2026-12-21T08:26:40.000Z"
         },
         {
-          "title": "Former NFL Coaches Agree, Mike McCarthy Isn't Fit to Run Steelers - Sports Illustrated",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOHMxYU9xWXBRcDJzOWJyUjZzQUF6Mld0TGlRTXI4WGZGSlJfRnFhQXAwMXpmS1d3cWhCN2xBVkt3bXcycHdoZ3ZJMGVsY19CZkJrRnk1bDVPVGFvQzU1TWVEOVFFLS10WEZ3SFk2SlBva0Y1b1ZFUndGU2ViUXVPeGRmT01RZ0Y4WFJGcTl5NmN1UDYzVFJKYjZnbndhYTlSSEk4Nmpn?oc=5",
-          "publishedAt": "2026-12-21T19:00:01.000Z"
-        },
-        {
-          "title": "Jaylen Warren just proved that Mike McCarthy has lost the Pittsburgh Steelers' locker room after taking a direct shot at him - A to Z Sports",
-          "source": "A to Z Sports",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVENrY1dkQVFyYldIeGNkbTEwb2ZkU2dVaTFKNDhqS3JEY1BTUW12N1dWaTVQZldGYzR4c2hiMkxraS1mc0U2UkcybER5aW42LVFSU3hJb2hTbWNtTDh1Z1ZOZFNnMW1qVXRaZHFwemdaLWxMV09pdmRCRURGLVU4RFQtdUZSUmtiRXBhLXlKZWxLV0s3cmhlRlVNMWFGc1djWmd3Y1lSeGJmM252NFVRTmhVZVpZVXo2OUFHSkY0REYxVXJnMDM1bU53MA?oc=5",
-          "publishedAt": "2026-12-21T11:00:00.000Z"
+          "title": "Steelers to start Will Howard at QB vs. Carolina - Steelers.com",
+          "source": "Steelers.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbll2aTgxcDRITVJWYl9RX0pOVmpSSzE4ODBhdHFMQkRhaG1aRnNkeTZqS2ZoaW1DcVlwMFZZWW1mMlZ2VXYyQlV1UHRxUTBxLTctUTg0ZXFSakJySkk4NlEtLXhaY1lyelcxTDhYY1BaVVRlZ2FLRkVQejg0anFSSGNMZw?oc=5",
+          "publishedAt": "2026-12-21T22:31:35.000Z"
         }
       ]
     },
@@ -247,12 +247,6 @@
           "source": "Fox News",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlLZ1VNaWhkeUpZakdveWhySWctQV9NYnZ2N0ZtN2dlNlltbUZfdEtnU000c3YydWJpTHp5NkhaNkdNSEloUmtuSzd0bnRIOU9mazZmX3p3TUtZTEFCN0tFMVVtMlE3R0lCWXZmd1RoNWxjWXp2bFpCVjhiNGhuWWVOTjc3cU02S2ZXUUtLZ3lXZjRPMFl5ajAtN0dHaUNWLTFFc2NaakUtV1JBSUZoeWV6cVg2QQ?oc=5",
           "publishedAt": "2026-12-18T15:24:56.000Z"
-        },
-        {
-          "title": "New & Upcoming Country Albums In 2026: Release Dates - Holler Country",
-          "source": "Holler Country",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BTGIySE1JWUZYM2U1cE1yT3R4TkpzZ2ZYNGVqZTFLZzhQMXR6elEzUWFNbnZkNl9IQTZzcXo5QXhxMjNGOEw5NGpTVk8ybVNReFpfU2trM09HWXJfc21QZjVCUzJVaXpaNHlVdjdPbGQwaElGNEtLUA?oc=5",
-          "publishedAt": "2026-12-11T08:00:00.000Z"
         },
         {
           "title": "Morgan Wallen Makes Rare Social Media Appearance To Share Exciting News About New Music - Country Now",
@@ -271,6 +265,12 @@
           "source": "Big Country News |",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEV2VUliLVJFRi1ya2g3NXd3eGdFUkpiSTNkUkdtckhJa2gxelJLdm1Ya3kxVFRHXzFuTXlzUkRDSG1LaGU3Nk9ObG5QLXZORGhfa1ZUano5c0hETjB0TkpwYm9yX3lScUVJRVZrbmVwVVg0SXJsNnd0NzhubFVnMXY0TVRkeGxOWEx4LTdxd1Y3UU5Pb19wTXFUZHhJM0pBQlZGNnZwaVg?oc=5",
           "publishedAt": "2026-12-07T18:30:09.000Z"
+        },
+        {
+          "title": "James Johnston Releases New Single ‘Heaven to Me’ Following Grand Ole Opry Debut - Rolling Stone Australia",
+          "source": "Rolling Stone Australia",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3dJY1c2REIxX19xelA5V3ZUM0JHTl82UmNlM1lsZU52ZWkwSUlWYzJsUndHTlFGMHUwZkxoQ1BfWlBRYkhzaEd4ZGFqY3dYQXJjR3hwRmJhb2dGUENTQ09vbFdaWkExN3BtdnNPWG9DWXR1WmlfYUgzYy14WWdWek0zdFpPQkQ5cFRFMmV1cHYtQjBq?oc=5",
+          "publishedAt": "2026-11-27T08:00:00.000Z"
         }
       ]
     }
